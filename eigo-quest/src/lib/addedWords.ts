@@ -75,11 +75,14 @@ function load(): AddedWord[] {
 
   // 同梱データの修正・追加を取り込む。分類（status）と自分で追加した単語はそのまま残す
   const seedById = new Map(seed.map((w) => [w.id, w]));
-  const merged = saved.words.map((w) => {
-    const s = seedById.get(w.id);
-    if (!s || w.custom) return w;
-    return { ...s, status: w.status, updatedAt: w.updatedAt };
-  });
+  // 同梱データから消えた単語（取り違えて直した単語など）は外す
+  const merged = saved.words
+    .filter((w) => w.custom || seedById.has(w.id))
+    .map((w) => {
+      const s = seedById.get(w.id);
+      if (!s || w.custom) return w;
+      return { ...s, status: w.status, updatedAt: w.updatedAt };
+    });
   const have = new Set(merged.map((w) => w.id));
   return [...merged, ...seed.filter((s) => !have.has(s.id))];
 }
