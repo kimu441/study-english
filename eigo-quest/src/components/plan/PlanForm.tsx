@@ -95,7 +95,7 @@ export default function PlanForm({ initial, today, counts, onSave, onCancel, onD
 
       <div className="flex gap-2">
         {onCancel && (
-          <button onClick={onCancel} className="rounded-2xl border-2 border-b-4 border-slate-200 px-5 py-3 font-black text-slate-400">
+          <button onClick={onCancel} className="rounded-2xl border-2 border-slate-200 px-5 py-3 font-black text-slate-400">
             戻る
           </button>
         )}

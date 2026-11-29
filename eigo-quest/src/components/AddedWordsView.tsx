@@ -115,8 +115,8 @@ export default function AddedWordsView() {
 
   return (
     <>
-      <section className="rounded-3xl border-b-8 border-sky-700 bg-sky-500 p-5 text-white">
-        <h2 className="text-lg font-black">追加単語</h2>
+      <section className="rounded-[20px] bg-brand-600 p-5 text-white">
+        <h2 className="text-lg font-black">単語カード</h2>
         <p className="mt-1 text-xs font-bold text-sky-100">
           音声で追加した単語を、めくるカードで覚えます（全{counts.all}語）
         </p>
@@ -190,7 +190,7 @@ export default function AddedWordsView() {
                 </span>
                 <span>{STATUS_LABEL[current.status]}</span>
               </div>
-              <div className="min-h-64 rounded-3xl border-2 border-b-8 border-slate-200 p-6 text-center">
+              <div className="min-h-64 rounded-[20px] border-2 border-ink p-6 text-center">
                 <div className="flex items-center justify-center gap-3">
                   <PosBadges pos={current.pos} />
                 </div>

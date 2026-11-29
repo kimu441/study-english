@@ -21,7 +21,7 @@ export default function Segmented<T extends string>({
   value,
   onChange,
   size = 'lg',
-  activeClass = 'text-green-600',
+  activeClass = 'text-ink',
 }: Props<T>) {
   const lg = size === 'lg';
   return (
@@ -30,8 +30,8 @@ export default function Segmented<T extends string>({
         <button
           key={o.id}
           onClick={() => onChange(o.id)}
-          className={`transition ${lg ? 'flex-1 rounded-xl py-2' : 'rounded-lg px-3 py-1'} ${
-            value === o.id ? `bg-white shadow-sm ${activeClass}` : 'text-slate-400'
+          className={`transition ${lg ? 'flex-1 rounded-xl py-2.5' : 'rounded-lg px-3 py-1'} ${
+            value === o.id ? `bg-white shadow-sm ${activeClass}` : 'text-slate-500'
           }`}
         >
           {o.label}

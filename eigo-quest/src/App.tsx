@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { BarChart3, BookOpen, CalendarDays, Layers, MessageSquareText, RotateCcw } from 'lucide-react';
+import { BarChart3, CalendarDays, GalleryVerticalEnd, NotebookText, RotateCcw } from 'lucide-react';
 import Header from './components/Header';
 import TrackHome from './components/TrackHome';
 import ReviewList from './components/ReviewList';
@@ -7,8 +7,7 @@ import Session from './components/session/Session';
 import Dashboard from './components/Dashboard';
 import PlanView from './components/plan/PlanView';
 import AddedWordsView from './components/AddedWordsView';
-import PlanBanner from './components/plan/PlanBanner';
-import TodayLeftBar from './components/plan/TodayLeftBar';
+import Segmented from './components/ui/Segmented';
 import { getStages } from './data/decks';
 import type { Card, ComposeMode, Deck, WordMode } from './types';
 import { useStore } from './lib/store';
@@ -18,12 +17,11 @@ import { pickSessionCards, type SessionItem, type SessionMode } from './lib/sess
 import { computePlan } from './lib/plan';
 import { usePref } from './lib/usePref';
 
-type Tab = Deck | 'added' | 'review' | 'plan' | 'dashboard';
+type Tab = 'today' | 'added' | 'review' | 'plan' | 'dashboard';
 
 const TABS = [
-  ['word', '単語', BookOpen],
-  ['composition', '英作文', MessageSquareText],
-  ['added', '追加', Layers],
+  ['today', 'きょう', NotebookText],
+  ['added', '単語カード', GalleryVerticalEnd],
   ['review', '復習', RotateCcw],
   ['plan', '計画', CalendarDays],
   ['dashboard', '記録', BarChart3],
@@ -34,11 +32,21 @@ const parseComposeMode = (v: string | null): ComposeMode => (v === 'type' ? 'typ
 const WORD_MODE_KEY = 'eigo-quest:word-mode';
 const parseWordMode = (v: string | null): WordMode => (v === 'listen' ? 'listen' : 'read');
 
-const isDeck = (t: Tab): t is Deck => t === 'word' || t === 'composition';
+const DECK_KEY = 'eigo-quest:deck';
+const parseDeck = (v: string | null): Deck => (v === 'composition' ? 'composition' : 'word');
+const DECK_OPTIONS = [
+  { id: 'word' as const, label: '単語' },
+  { id: 'composition' as const, label: '瞬間英作文' },
+];
 
 export default function App() {
   const { cards, logs, plan, customWords, answerCard, removeFromReview, setPlan, saveCustomWords, reset, loadDemo } = useStore();
-  const [tab, setTab] = useState<Tab>('word');
+  const [tab, setTabState] = useState<Tab>('today');
+  const setTab = (t: Tab) => {
+    setTabState(t);
+    window.scrollTo(0, 0);
+  };
+  const [deck, setDeck] = usePref(DECK_KEY, parseDeck);
   const [composeMode, changeComposeMode] = usePref(COMPOSE_MODE_KEY, parseComposeMode);
   const [wordMode, changeWordMode] = usePref(WORD_MODE_KEY, parseWordMode);
   const [session, setSession] = useState<{ key: number; items: SessionItem[] } | null>(null);
@@ -46,8 +54,8 @@ export default function App() {
   const today = todayStr();
   const stages = useMemo(() => getStages(customWords), [customWords]);
   const stageOrder = useMemo(() => Object.fromEntries(stages.map((s, i) => [s.id, i])), [stages]);
-  const deckStages = useMemo(() => stages.filter((s) => s.deck === tab), [stages, tab]);
-  const deckCards = useMemo(() => cards.filter((c) => c.deck === tab), [cards, tab]);
+  const deckStages = useMemo(() => stages.filter((s) => s.deck === deck), [stages, deck]);
+  const deckCards = useMemo(() => cards.filter((c) => c.deck === deck), [cards, deck]);
   const reviewCount = cards.filter((c) => c.inReviewList).length;
 
   const streak = useMemo(() => getStreak(logs, today), [logs, today]);
@@ -58,6 +66,11 @@ export default function App() {
     const items = pickSessionCards(pool, { mode, stageId, stageOrder });
     if (items.length === 0) return;
     setSession({ key: Date.now(), items });
+  };
+  const startItems = (items: SessionItem[]) => setSession({ key: Date.now(), items });
+  const goDeck = (d: Deck) => {
+    setDeck(d);
+    setTab('today');
   };
 
   if (session) {
@@ -77,19 +90,18 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-white">
-      <Header streak={streak.current} studiedToday={streak.studiedToday} xpToday={xpToday}>
-        {isDeck(tab) && planSummary && <TodayLeftBar summary={planSummary} />}
-      </Header>
-      <main className="mx-auto max-w-xl space-y-6 px-4 pb-28 pt-5">
-        {isDeck(tab) && (
+      <Header streak={streak.current} studiedToday={streak.studiedToday} xpToday={xpToday} />
+      <main className="mx-auto max-w-xl space-y-5 px-5 pb-28 pt-1">
+        {tab === 'today' && (
           <>
-            <PlanBanner summary={planSummary} onOpen={() => setTab('plan')} />
+            <Segmented options={DECK_OPTIONS} value={deck} onChange={setDeck} />
             <TrackHome
-              key={tab}
-              deck={tab}
+              key={deck}
+              deck={deck}
               stages={deckStages}
               cards={deckCards}
               onStart={start}
+              onStartItems={startItems}
               planSummary={planSummary}
               onOpenPlan={() => setTab('plan')}
               customWords={customWords}
@@ -103,24 +115,26 @@ export default function App() {
         )}
         {tab === 'added' && <AddedWordsView />}
         {tab === 'review' && <ReviewList cards={cards} onStart={(pool) => start(pool, 'review')} onRemove={removeFromReview} />}
-        {tab === 'plan' && <PlanView cards={cards} logs={logs} plan={plan} summary={planSummary} today={today} onSave={setPlan} onGo={setTab} />}
+        {tab === 'plan' && <PlanView cards={cards} logs={logs} plan={plan} summary={planSummary} today={today} onSave={setPlan} onGo={goDeck} />}
         {tab === 'dashboard' && <Dashboard cards={cards} logs={logs} onDemo={loadDemo} onReset={reset} />}
       </main>
 
-      <nav className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-xl gap-1 px-2 py-2">
+      <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white pb-[env(safe-area-inset-bottom)]">
+        <div className="mx-auto grid max-w-xl grid-cols-5 px-2 pt-1.5 pb-2">
           {TABS.map(([id, label, Icon]) => (
             <button
               key={id}
               onClick={() => setTab(id)}
-              className={`relative flex flex-1 flex-col items-center gap-0.5 rounded-2xl border-2 py-1.5 text-[11px] font-black ${
-                tab === id ? 'border-sky-300 bg-sky-100 text-sky-500' : 'border-transparent text-slate-400'
+              aria-current={tab === id ? 'page' : undefined}
+              className={`relative flex flex-col items-center gap-0.5 py-1.5 text-[11px] font-black transition ${
+                tab === id ? 'text-brand-600' : 'text-slate-500 hover:text-ink'
               }`}
             >
-              <Icon className="h-6 w-6" />
+              <Icon className="h-6 w-6" strokeWidth={tab === id ? 2.2 : 1.8} />
               {label}
+              {tab === id && <i aria-hidden className="absolute -bottom-0.5 h-[3px] w-5 rounded-full bg-brand-600" />}
               {id === 'review' && reviewCount > 0 && (
-                <span className="absolute right-[18%] top-0.5 min-w-5 rounded-full bg-rose-500 px-1 text-[10px] leading-5 text-white">
+                <span className="absolute right-[18%] top-0 min-w-[18px] rounded-full bg-ink px-1 text-center text-[10px] leading-[18px] text-white">
                   {reviewCount > 99 ? '99+' : reviewCount}
                 </span>
               )}

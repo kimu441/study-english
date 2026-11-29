@@ -69,7 +69,7 @@ export default function PlanView({ cards, logs, plan, summary, today, onSave, on
   return (
     <>
       {/* カウントダウン */}
-      <section className="relative overflow-hidden rounded-3xl border-b-8 border-indigo-800 bg-indigo-500 p-5 text-white">
+      <section className="relative overflow-hidden rounded-[20px] bg-brand-600 p-5 text-white">
         <div className="absolute -right-6 -top-6 h-28 w-28 rounded-full bg-white/10" />
         <div className="relative flex items-center gap-4">
           <CalendarClock className="h-14 w-14 shrink-0" />

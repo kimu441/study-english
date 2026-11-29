@@ -23,12 +23,12 @@ interface Props {
   planSummary?: PlanSummary | null;
 }
 
-const REASON: Record<SessionReason, { label: string; cls: string }> = {
-  review: { label: '復習リスト', cls: 'bg-rose-100 text-rose-600' },
-  weak: { label: '苦手', cls: 'bg-red-100 text-red-600' },
-  due: { label: '復習日', cls: 'bg-amber-100 text-amber-600' },
-  new: { label: '新出', cls: 'bg-sky-100 text-sky-600' },
-  extra: { label: '練習', cls: 'bg-slate-100 text-slate-500' },
+const REASON: Record<SessionReason, { label: string }> = {
+  review: { label: '復習リスト' },
+  weak: { label: '苦手' },
+  due: { label: '復習' },
+  new: { label: '新出' },
+  extra: { label: '練習' },
 };
 
 export default function Session({ items, allCards, onRecord, onExit, composeMode = 'type', wordMode = 'read', planSummary = null }: Props) {
@@ -137,6 +137,15 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
 
   if (!card || !item) return null;
   const reason = REASON[item.reason];
+  const questionLead = card.type === 'vocab'
+            ? listening
+              ? '音声を聞いて、意味を選ぼう'
+              : reverse
+              ? '日本語の意味はどれ？'
+              : '英語で正しいのはどれ？'
+            : oral
+              ? '英語で言ってみよう（声に出して）'
+              : '英語にしてみよう';
   const progress = ((index + (phase === 'review' ? 1 : 0)) / queue.length) * 100;
 
   return (
@@ -146,11 +155,12 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
         <button onClick={onExit} className="text-slate-400 hover:text-slate-600" aria-label="終了">
           <X className="h-7 w-7" />
         </button>
-        <div className="h-4 flex-1 overflow-hidden rounded-full bg-slate-200">
-          <div className="relative h-full rounded-full bg-green-500 transition-all duration-500" style={{ width: `${progress}%` }}>
-            <div className="absolute inset-x-2 top-1 h-1 rounded-full bg-white/40" />
-          </div>
+        <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-valuenow={Math.round(progress)} aria-valuemin={0} aria-valuemax={100}>
+          <div className="h-full rounded-full bg-brand-600 transition-all duration-500" style={{ width: `${progress}%` }} />
         </div>
+        <span className="w-11 text-right text-[13px] font-black tabular-nums text-slate-500">
+          {Math.min(index + 1, queue.length)}/{queue.length}
+        </span>
         <button
           onClick={() => {
             setSoundOn(!sound);
@@ -170,37 +180,25 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
 
       {/* 問題エリア */}
       <div className="mx-auto w-full max-w-xl flex-1 overflow-y-auto px-4 pb-72">
-        <div className="mb-3 flex items-center gap-2">
-          <span className={`rounded-full px-3 py-1 text-xs font-black ${reason.cls}`}>{reason.label}</span>
-          <span className="rounded-full bg-purple-100 px-3 py-1 text-xs font-black text-purple-600">
-            {levelLabel(card)}
-          </span>
-          {card.inReviewList && item.reason !== 'review' && (
-            <span className="rounded-full bg-rose-100 px-3 py-1 text-xs font-black text-rose-600">復習リスト</span>
-          )}
-          <span className="truncate text-xs font-extrabold text-slate-400">
-            {card.deck === 'word' ? `${BOOK_META[card.book].label} 単語` : DECK_META[card.deck].label}・
-            {cardTag(card)}
-          </span>
-        </div>
-        <h2 className="mb-5 text-xl font-black text-slate-700">
-          {card.type === 'vocab'
-            ? listening
-              ? '音声を聞いて、意味を選ぼう'
-              : reverse
-              ? '日本語の意味はどれ？'
-              : '英語で正しいのはどれ？'
-            : oral
-              ? '英語で言ってみよう（声に出して）'
-              : '英語にしてみよう'}
-        </h2>
+        <p className="mb-2.5 truncate text-xs font-bold text-slate-500">
+          {[
+            reason.label,
+            levelLabel(card),
+            card.inReviewList && item.reason !== 'review' ? '復習リスト' : null,
+            `${card.deck === 'word' ? `${BOOK_META[card.book].label} 単語` : DECK_META[card.deck].label}・${cardTag(card)}`,
+          ]
+            .filter(Boolean)
+            .join(' ・ ')}
+        </p>
+        <h2 className="sr-only">{questionLead}</h2>
 
         <div
           key={`${index}-${phase === 'review' ? correct : 'q'}`}
-          className={`mb-6 flex items-start gap-3 ${phase === 'review' ? (correct ? 'animate-pop' : 'animate-shake') : ''}`}
+          className={`relative mb-5 rounded-[18px] border-2 border-ink px-5 pb-6 pt-7 text-center ${phase === 'review' ? (correct ? 'animate-pop' : 'animate-shake') : ''}`}
         >
-          <div className="text-5xl">🦉</div>
-          <div className="relative flex items-center gap-2 rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 text-xl font-extrabold text-slate-700">
+          <i aria-hidden className="absolute left-3.5 top-3.5 h-3.5 w-3.5 rounded-full border-2 border-ink" />
+          <p aria-hidden className="text-[13px] font-bold text-slate-500">{questionLead}</p>
+          <div className={`mt-1.5 flex items-center justify-center gap-2 font-black leading-snug text-ink ${card.type === 'vocab' ? 'text-[28px]' : 'text-xl'}`}>
             {listening && phase !== 'review' ? (
               // 答えるまでは英語を隠す
               <button onClick={() => speak(card.answer)} className="flex items-center gap-2 text-sky-500" aria-label="もう一度聞く">
@@ -217,7 +215,6 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
                 )}
               </>
             )}
-            <span className="absolute -left-[7px] top-5 h-3 w-3 rotate-45 border-b-2 border-l-2 border-slate-200 bg-white" />
           </div>
         </div>
 
@@ -233,8 +230,8 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
                     ? 'border-red-500 bg-red-100 text-red-600'
                     : 'border-slate-200 text-slate-400'
                 : isSel
-                  ? 'border-sky-400 bg-sky-100 text-sky-600'
-                  : 'border-slate-200 text-slate-700 hover:bg-slate-50';
+                  ? 'border-brand-600 bg-brand-50 text-brand-700'
+                  : 'border-slate-200 text-ink hover:border-slate-300';
               return (
                 <button
                   key={c}
@@ -243,9 +240,9 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
                     setSelected(c);
                     sfx.tap();
                   }}
-                  className={`flex items-center gap-3 rounded-2xl border-2 border-b-4 px-4 py-3.5 text-left text-lg font-extrabold transition active:translate-y-0.5 active:border-b-2 ${cls}`}
+                  className={`flex min-h-[60px] items-center gap-3.5 rounded-2xl border-2 px-4 py-3 text-left text-lg font-black transition active:scale-[.99] ${cls}`}
                 >
-                  <span className="flex h-7 w-7 items-center justify-center rounded-lg border-2 border-current text-sm">{i + 1}</span>
+                  <span className="flex h-[26px] w-[26px] shrink-0 items-center justify-center rounded-[7px] border-2 border-current text-[13px] opacity-70">{i + 1}</span>
                   {c}
                 </button>
               );
@@ -296,7 +293,7 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
           <div className="mx-auto flex max-w-xl gap-3">
             <button
               onClick={() => check(true)}
-              className="rounded-2xl border-2 border-b-4 border-slate-200 px-5 py-3.5 font-black text-slate-400 active:translate-y-0.5 active:border-b-2"
+              className="rounded-2xl border-2 border-slate-200 px-5 py-3.5 font-black text-slate-500 transition hover:border-slate-300 active:scale-[.98]"
             >
               わからない
             </button>
@@ -326,7 +323,7 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
             <div className="grid grid-cols-2 gap-3">
               <button
                 onClick={() => judge(false)}
-                className="rounded-2xl border-b-4 border-red-700 bg-red-500 py-3.5 text-lg font-black text-white active:translate-y-0.5 active:border-b-2"
+                className="rounded-2xl bg-red-500 py-3.5 text-lg font-black text-white transition hover:bg-red-600 active:scale-[.98]"
               >
                 言えなかった
               </button>

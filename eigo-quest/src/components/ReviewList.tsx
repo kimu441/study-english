@@ -36,7 +36,7 @@ export default function ReviewList({ cards, onStart, onRemove }: Props) {
 
   return (
     <>
-      <section className="relative overflow-hidden rounded-3xl border-b-8 border-rose-700 bg-rose-500 p-5 text-white">
+      <section className="relative overflow-hidden rounded-[20px] bg-brand-600 p-5 text-white">
         <div className="absolute -right-6 -top-6 h-28 w-28 rounded-full bg-white/10" />
         <div className="relative flex items-center gap-4">
           <div className="flex h-24 w-24 shrink-0 flex-col items-center justify-center rounded-3xl bg-white/20">
@@ -53,7 +53,7 @@ export default function ReviewList({ cards, onStart, onRemove }: Props) {
         <button
           onClick={() => onStart(shown)}
           disabled={shown.length === 0}
-          className="relative mt-4 flex w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-slate-300 bg-white py-3.5 text-lg font-black text-rose-600 transition active:translate-y-0.5 active:border-b-2 disabled:opacity-60"
+          className="relative mt-4 flex w-full items-center justify-center gap-2 rounded-2xl bg-white py-3.5 text-lg font-black text-rose-600 transition active:translate-y-0.5 active:border-b-2 disabled:opacity-60"
         >
           <Play className="h-5 w-5 fill-rose-600" />
           {shown.length === 0 ? '復習する問題はありません' : `復習をはじめる（最大10問）`}

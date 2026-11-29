@@ -16,7 +16,7 @@ interface Props {
 
 const WEEKS = 16;
 const MILESTONES = [3, 7, 14, 30, 50, 100, 200, 365];
-const LEVEL_CLS = ['bg-slate-100', 'bg-green-200', 'bg-green-400', 'bg-green-500', 'bg-green-700'];
+const LEVEL_CLS = ['bg-slate-100', 'bg-brand-200', 'bg-brand-400', 'bg-brand-600', 'bg-brand-800'];
 
 function level(metric: 'count' | 'xp', v: number) {
   if (v <= 0) return 0;
@@ -70,8 +70,8 @@ export default function Dashboard({ cards, logs, onDemo, onReset }: Props) {
   const total = deckCards.length || 1;
   const unit = DECK_META[deck].unit;
   const segs = [
-    { key: 'mastered', label: 'マスター済', n: status.mastered, color: '#22c55e', bar: 'bg-green-500' },
-    { key: 'learning', label: '学習中', n: status.learning, color: '#38bdf8', bar: 'bg-sky-400' },
+    { key: 'mastered', label: 'マスター済', n: status.mastered, color: '#6A00FF', bar: 'bg-brand-600' },
+    { key: 'learning', label: '学習中', n: status.learning, color: '#BE94FF', bar: 'bg-brand-300' },
     { key: 'new', label: '未学習', n: status.new, color: '#cbd5e1', bar: 'bg-slate-300' },
   ];
   const R = 48;
@@ -81,7 +81,7 @@ export default function Dashboard({ cards, logs, onDemo, onReset }: Props) {
   return (
     <div className="space-y-5">
       {/* ストリーク + 激励 */}
-      <section className="rounded-3xl border-b-8 border-orange-600 bg-orange-500 p-5 text-white">
+      <section className="rounded-[20px] bg-brand-600 p-5 text-white">
         <div className="flex items-center gap-4">
           <Flame className={`h-16 w-16 fill-yellow-300 text-yellow-300 ${streak.studiedToday ? 'animate-flame' : 'opacity-60'}`} />
           <div>
@@ -109,7 +109,7 @@ export default function Dashboard({ cards, logs, onDemo, onReset }: Props) {
       <section className="grid grid-cols-2 gap-3">
         {[
           { icon: <Zap className="h-6 w-6 fill-yellow-400 text-yellow-400" />, label: '累計XP', value: totalXp.toLocaleString(), cls: 'border-yellow-200' },
-          { icon: <Trophy className="h-6 w-6 fill-amber-400 text-amber-500" />, label: '最長ストリーク', value: `${streak.longest}日`, cls: 'border-amber-200' },
+          { icon: <Trophy className="h-6 w-6 text-brand-600" />, label: '最長ストリーク', value: `${streak.longest}日`, cls: 'border-slate-200' },
           { icon: <Target className="h-6 w-6 text-sky-500" />, label: '正解率', value: `${accuracy}%`, cls: 'border-sky-200' },
           { icon: <Award className="h-6 w-6 text-purple-500" />, label: '解いた問題', value: `${logs.length}問`, cls: 'border-purple-200' },
         ].map((s) => (
@@ -121,12 +121,12 @@ export default function Dashboard({ cards, logs, onDemo, onReset }: Props) {
             <div className="mt-1 text-2xl font-black text-slate-700">{s.value}</div>
           </div>
         ))}
-        <div className="col-span-2 rounded-2xl border-2 border-green-200 bg-white p-4">
+        <div className="col-span-2 rounded-2xl border-2 border-slate-200 bg-white p-4">
           <div className="flex items-baseline justify-between">
-            <span className="text-lg font-black text-green-600">Lv.{lv}</span>
+            <span className="text-lg font-black text-brand-600">Lv.{lv}</span>
             <span className="text-xs font-extrabold text-slate-400">次のレベルまで {100 - lvPct} XP</span>
           </div>
-          <ProgressBar pct={lvPct} className="mt-2 h-3 bg-slate-200" barClass="bg-green-500 transition-all duration-700" />
+          <ProgressBar pct={lvPct} className="mt-2 h-3 bg-slate-200" barClass="bg-brand-600 transition-all duration-700" />
         </div>
       </section>
 
@@ -209,7 +209,7 @@ export default function Dashboard({ cards, logs, onDemo, onReset }: Props) {
               })}
             </svg>
             <div className="absolute inset-0 flex flex-col items-center justify-center">
-              <span className="text-2xl font-black text-green-600">{Math.round((status.mastered / total) * 100)}%</span>
+              <span className="text-2xl font-black text-brand-600">{Math.round((status.mastered / total) * 100)}%</span>
               <span className="text-[10px] font-extrabold text-slate-400">マスター</span>
             </div>
           </div>
