@@ -74,7 +74,7 @@ export default function PlanView({ cards, logs, plan, summary, today, onSave, on
         <div className="relative flex items-center gap-4">
           <CalendarClock className="h-14 w-14 shrink-0" />
           <div className="min-w-0 flex-1">
-            <div className="text-xs font-extrabold text-white/80">TOEIC Bridge 試験日 {formatDateJa(plan.examDate)}</div>
+            <div className="text-xs font-extrabold text-white/80">試験日 {formatDateJa(plan.examDate)}</div>
             {s.daysLeft > 0 ? (
               <div className="text-4xl font-black leading-tight">
                 あと{s.daysLeft}

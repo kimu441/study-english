@@ -4,14 +4,17 @@ export type CardType = 'vocab' | 'speaking';
 /** 自己評価（SRSへの入力） */
 export type Rating = 'again' | 'hard' | 'good' | 'easy';
 
-/** 問題のグループ: TOEIC Bridge 単語 / 瞬間英作文 */
+/** 問題のグループ: 単語 / 瞬間英作文 */
 export type Deck = 'word' | 'composition';
 
-/** 単語帳: TOEIC Bridge / 高校必修800 / マイ単語帳（瞬間英作文は常に 'toeic'） */
-export type BookId = 'toeic' | 'core800' | 'custom';
+/**
+ * 単語帳: TOEIC Bridge（'toeic'。既存の学習データとの互換のため名前はそのまま） / TOEIC L&R / 高校必修800 / マイ単語帳
+ * 瞬間英作文は 'toeic'（Bridge）か 'toeiclr'（L&R）
+ */
+export type BookId = 'toeic' | 'toeiclr' | 'core800' | 'custom';
 
-/** 単語レベル: 中学 / 高校 */
-export type WordLevel = 'junior' | 'senior';
+/** レベル: TOEIC Bridge は 中学 / 高校、TOEIC L&R はスコア帯 600点 / 730点 / 860点 */
+export type WordLevel = 'junior' | 'senior' | 's600' | 's730' | 's860';
 
 /** 単語の解き方: 通常（文字を見る） / リスニング（音声だけ聞いて意味を選ぶ） */
 export type WordMode = 'read' | 'listen';
@@ -93,7 +96,7 @@ export interface Stage {
   emoji: string;
 }
 
-/** 学習範囲の単位（例: 'word:junior' = TOEIC Bridge 単語・中学レベル、'core800' = 高校必修800） */
+/** 学習範囲の単位（例: 'word:junior' = TOEIC Bridge 単語・中学レベル、'word:s730' = TOEIC L&R 単語・730点レベル、'core800' = 高校必修800） */
 export type ScopeKey = `${Deck}:${WordLevel}` | 'core800' | 'custom';
 
 /** マイ単語帳に登録した単語 */

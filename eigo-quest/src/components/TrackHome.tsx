@@ -6,7 +6,7 @@ import LearnSheet from './LearnSheet';
 import CustomWordsPanel from './CustomWordsPanel';
 import type { ModeOption } from './ModePicker';
 import { CardHole } from './Logo';
-import { BOOK_META, DECK_META, LEVELS, LEVEL_LABEL, WORD_BOOKS } from '../data/decks';
+import { BOOK_META, COMPOSE_BOOKS, DECK_META, LEVELS, LEVEL_LABEL, WORD_BOOKS } from '../data/decks';
 import { todayStr } from '../lib/srs';
 import { getStageStates, isDue, isWeak } from '../lib/stats';
 import { pickSessionCards, shuffle, SESSION_SIZE, type SessionItem, type SessionMode } from '../lib/session';
@@ -33,11 +33,13 @@ interface Props {
   onOpenPlan: () => void;
 }
 
-const LEVEL_KEY = (deck: Deck) => `eigo-quest:level:${deck}`;
-const BOOK_KEY = 'eigo-quest:book';
+/** レベルの保存キー（TOEIC Bridge は従来のキーのまま、TOEIC L&R は別に覚える） */
+const LEVEL_KEY = (deck: Deck, book: BookId) => `eigo-quest:level:${deck}${book === 'toeiclr' ? ':toeiclr' : ''}`;
+/** 単語帳の保存キー（単語は従来のキー、瞬間英作文は教材ごと） */
+const BOOK_KEY = (deck: Deck) => (deck === 'word' ? 'eigo-quest:book' : 'eigo-quest:book:composition');
+const booksOf = (deck: Deck) => (deck === 'word' ? WORD_BOOKS : COMPOSE_BOOKS);
 
-const parseLevel = (v: string | null): WordLevel => (v === 'senior' ? 'senior' : 'junior');
-const parseBook = (v: string | null): BookId => WORD_BOOKS.find((b) => b === v) ?? 'toeic';
+const parseLevel = (v: string | null): WordLevel => LEVELS.find((l) => l === v) ?? 'junior';
 
 const WORD_MODES: ModeOption<WordMode>[] = [
   { id: 'read', label: '通常', sub: '英⇔日の4択', Icon: BookOpen },
@@ -70,11 +72,11 @@ export default function TrackHome({
   planSummary,
   onOpenPlan,
 }: Props) {
-  const [savedBook, changeBook] = usePref(BOOK_KEY, parseBook);
-  const [savedLevel, changeLevel] = usePref(LEVEL_KEY(deck), parseLevel);
+  const books = booksOf(deck);
+  const parseBook = (v: string | null): BookId => books.find((b) => b === v) ?? 'toeic';
+  const [book, changeBook] = usePref(BOOK_KEY(deck), parseBook);
+  const [savedLevel, changeLevel] = usePref(LEVEL_KEY(deck, book), parseLevel);
   const [sheet, setSheet] = useState(false);
-  // 瞬間英作文は TOEIC Bridge のみ
-  const book: BookId = deck === 'word' ? savedBook : 'toeic';
   const today = todayStr();
 
   const bookStages = useMemo(() => stages.filter((s) => s.book === book), [stages, book]);
@@ -125,7 +127,7 @@ export default function TrackHome({
     deck === 'word'
       ? WORD_MODES.find((m) => m.id === wordMode)?.label
       : COMPOSE_MODES.find((m) => m.id === composeMode)?.label;
-  const learnLabel = [deck === 'word' ? BOOK_META[book].label : 'TOEIC Bridge', levels.length > 1 ? LEVEL_LABEL[level] : null, modeLabel]
+  const learnLabel = [BOOK_META[book].label, levels.length > 1 ? LEVEL_LABEL[level] : null, modeLabel]
     .filter(Boolean)
     .join('・');
   const cleared = states.filter((s) => s.status === 'completed').length;
@@ -232,6 +234,7 @@ export default function TrackHome({
       {sheet && (
         <LearnSheet
           deck={deck}
+          books={books}
           book={book}
           onBook={changeBook}
           levels={levels}

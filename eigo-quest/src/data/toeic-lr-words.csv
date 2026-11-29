@@ -1,0 +1,502 @@
+level,category,english,japanese,example,example_ja
+# TOEIC L&R 500（独自選定）。800点を目標に 600点・730点・860点 のスコア帯に分けています。市販の単語帳とは無関係です。
+s600,オフィス・人事,coworker,同僚,My coworker helped me with the report.,同僚が報告書を手伝ってくれました。
+s600,オフィス・人事,personnel department,人事部,Send your form to the personnel department.,用紙を人事部に送ってください。
+s600,オフィス・人事,division,部門,She manages the sales division.,彼女は営業部門を統括しています。
+s600,オフィス・人事,head office,本店・本社,The head office is in Osaka.,本社は大阪にあります。
+s600,オフィス・人事,branch office,支店・支社,He works at the Fukuoka branch office.,彼は福岡支社で勤務しています。
+s600,オフィス・人事,appoint,任命する,She was appointed head of sales.,彼女は営業部長に任命されました。
+s600,オフィス・人事,promotion,昇進,Congratulations on your promotion!,ご昇進おめでとうございます。
+s600,オフィス・人事,retirement,退職,We held a party for his retirement.,彼の退職祝いのパーティーを開きました。
+s600,オフィス・人事,duty,職務・任務,Her duties include answering calls.,彼女の職務には電話対応が含まれます。
+s600,オフィス・人事,in charge,担当して,Who is in charge here?,ここの責任者はどなたですか。
+s600,オフィス・人事,paperwork,書類仕事,I have a lot of paperwork today.,今日は書類仕事がたくさんあります。
+s600,オフィス・人事,copier,コピー機,The copier on the third floor is broken.,3階のコピー機が壊れています。
+s600,オフィス・人事,stationery,文房具,Stationery is kept in this drawer.,文房具はこの引き出しにしまってあります。
+s600,オフィス・人事,drawer,引き出し,The keys are in the top drawer.,鍵は一番上の引き出しにあります。
+s600,オフィス・人事,overtime,残業,I worked overtime yesterday.,昨日は残業しました。
+s600,オフィス・人事,day off,休日,I'm taking a day off tomorrow.,明日は休みを取ります。
+s600,オフィス・人事,paid leave,有給休暇,I have ten days of paid leave.,有給休暇が10日あります。
+s600,オフィス・人事,workplace,職場,We want a safe workplace.,安全な職場にしたいと考えています。
+s600,オフィス・人事,workshop,研修会,I joined a workshop on leadership.,リーダーシップの研修会に参加しました。
+s600,オフィス・人事,memo,社内連絡・メモ,Please read the memo from the manager.,部長からの社内連絡を読んでください。
+s600,会議・予定,agenda,議題・予定表,Let's look at today's agenda.,今日の議題を見てみましょう。
+s600,会議・予定,attendee,出席者,All attendees will receive a name tag.,出席者全員に名札が配られます。
+s600,会議・予定,participant,参加者,Each participant gets a free lunch.,参加者には無料の昼食が出ます。
+s600,会議・予定,reschedule,予定を変更する,Can we reschedule our meeting?,会議の予定を変更できますか。
+s600,会議・予定,run late,（予定より）遅れる・長引く,The meeting is running late.,会議が予定より長引いています。
+s600,会議・予定,minutes,議事録,Who will take the minutes today?,今日は誰が議事録をとりますか。
+s600,会議・予定,handout,配布資料,Please look at the handout.,配布資料をご覧ください。
+s600,会議・予定,projector,プロジェクター,The projector is not working.,プロジェクターが動きません。
+s600,会議・予定,suggestion,提案,Do you have any suggestions?,何か提案はありますか。
+s600,会議・予定,brainstorm,意見を出し合う,Let's brainstorm some ideas.,アイデアを出し合いましょう。
+s600,会議・予定,conference call,電話会議,We have a conference call at 2.,2時に電話会議があります。
+s600,会議・予定,session,集まり・講座,The morning session starts at 9.,午前の部は9時に始まります。
+s600,会議・予定,keynote speech,基調講演,The CEO will give the keynote speech.,CEOが基調講演を行います。
+s600,会議・予定,venue,会場,The venue for the event has changed.,イベントの会場が変わりました。
+s600,会議・予定,register for,〜に申し込む,Please register for the seminar online.,セミナーにはオンラインで申し込んでください。
+s600,会議・予定,registration,登録・申し込み,Registration closes on Friday.,申し込みは金曜日に締め切られます。
+s600,会議・予定,overview,概要,Here is an overview of the project.,これがプロジェクトの概要です。
+s600,会議・予定,wrap up,締めくくる,Let's wrap up the meeting.,会議を締めくくりましょう。
+s600,会議・予定,in time,間に合って,We arrived in time for the meeting.,会議に間に合いました。
+s600,会議・予定,time slot,時間枠,Please choose a time slot.,時間枠を選んでください。
+s600,営業・顧客,sales representative,営業担当者,A sales representative will call you.,営業担当者からお電話します。
+s600,営業・顧客,clientele,顧客（層）,The shop has a loyal clientele.,その店には固定客がついています。
+s600,営業・顧客,regular customer,常連客,She is one of our regular customers.,彼女は当店の常連客の一人です。
+s600,営業・顧客,place an order,注文する,I'd like to place an order.,注文をしたいのですが。
+s600,営業・顧客,shipment,出荷・発送品,The shipment arrived late.,発送品の到着が遅れました。
+s600,営業・顧客,shipping,配送・送料,Shipping is free for orders over 50 dollars.,50ドル以上の注文は送料無料です。
+s600,営業・顧客,invoice,請求書,We will send you an invoice.,請求書をお送りします。
+s600,営業・顧客,bill,請求書・請求する,Could you send me the bill?,請求書を送っていただけますか。
+s600,営業・顧客,satisfied,満足した,Are you satisfied with our service?,当社のサービスにご満足いただけていますか。
+s600,営業・顧客,feedback,意見・感想,Thank you for your feedback.,ご意見ありがとうございます。
+s600,営業・顧客,survey,調査・アンケート,Please fill out this survey.,このアンケートに記入してください。
+s600,営業・顧客,questionnaire,アンケート用紙,Please complete the questionnaire.,アンケート用紙にご記入ください。
+s600,営業・顧客,quote,見積もり,Could you send me a price quote?,価格の見積もりを送っていただけますか。
+s600,営業・顧客,estimate,見積もり,The estimate was higher than expected.,見積もりは予想より高かったです。
+s600,営業・顧客,inquiry,問い合わせ,Thank you for your inquiry.,お問い合わせありがとうございます。
+s600,営業・顧客,catalog,カタログ,Please see our new catalog.,新しいカタログをご覧ください。
+s600,営業・顧客,demonstration,実演,He gave a demonstration of the new phone.,彼は新しい電話の実演をしました。
+s600,営業・顧客,potential,見込みのある・潜在的な,We met some potential customers.,見込み客の何人かに会いました。
+s600,営業・顧客,commission,手数料・歩合,Salespeople earn a commission on each sale.,販売員は売上ごとに歩合を得ます。
+s600,営業・顧客,customer base,顧客層,We want to grow our customer base.,顧客層を広げたいと考えています。
+s600,買い物・店舗,out of stock,在庫切れの,The printer ink is out of stock.,プリンターのインクは在庫切れです。
+s600,買い物・店舗,checkout,レジ・会計,Please pay at the checkout.,レジでお支払いください。
+s600,買い物・店舗,shelf,棚,The books are on the top shelf.,本は一番上の棚にあります。
+s600,買い物・店舗,display,陳列する・展示,New shoes are displayed in the window.,新しい靴がショーウィンドウに陳列されています。
+s600,買い物・店舗,merchandise,商品,All merchandise is on sale.,全商品がセール中です。
+s600,買い物・店舗,on sale,セール中の・販売中の,These jackets are on sale.,これらのジャケットはセール中です。
+s600,買い物・店舗,clearance sale,在庫一掃セール,The store is having a clearance sale.,その店は在庫一掃セールを行っています。
+s600,買い物・店舗,try on,試着する,May I try on this coat?,このコートを試着してもいいですか。
+s600,買い物・店舗,fitting room,試着室,The fitting room is over there.,試着室はあちらです。
+s600,買い物・店舗,membership,会員資格,Membership is free this month.,今月は会員登録が無料です。
+s600,買い物・店舗,loyalty card,ポイントカード,Do you have a loyalty card?,ポイントカードはお持ちですか。
+s600,買い物・店舗,grocery store,食料品店,I stopped at the grocery store.,食料品店に寄りました。
+s600,買い物・店舗,produce,農産物・青果,The produce section is near the entrance.,青果売り場は入り口の近くです。
+s600,買い物・店舗,retail,小売り,She works in retail.,彼女は小売業で働いています。
+s600,買い物・店舗,retailer,小売業者,The retailer opened ten new stores.,その小売業者は10店舗を新たに開きました。
+s600,買い物・店舗,wholesale,卸売り,We buy paper at wholesale prices.,紙を卸値で買っています。
+s600,買い物・店舗,souvenir,おみやげ,I bought a souvenir for my family.,家族におみやげを買いました。
+s600,買い物・店舗,appliance,家電製品,This store sells kitchen appliances.,この店は台所用家電を売っています。
+s600,買い物・店舗,customer review,商品レビュー,Read the customer reviews before you buy.,買う前にレビューを読んでください。
+s600,買い物・店舗,business hours,営業時間,Our business hours are 10 to 7.,営業時間は10時から7時です。
+s600,旅行・出張,business trip,出張,He is on a business trip to Seoul.,彼はソウルに出張中です。
+s600,旅行・出張,boarding pass,搭乗券,Please show your boarding pass.,搭乗券をお見せください。
+s600,旅行・出張,connecting flight,乗り継ぎ便,I missed my connecting flight.,乗り継ぎ便に乗り遅れました。
+s600,旅行・出張,gate,搭乗口,The flight leaves from gate 12.,その便は12番搭乗口から出発します。
+s600,旅行・出張,baggage claim,手荷物受取所,Pick up your bags at baggage claim.,手荷物受取所でかばんを受け取ってください。
+s600,旅行・出張,carry-on,機内持ち込みの,You can bring one carry-on bag.,機内持ち込みのかばんは1つまでです。
+s600,旅行・出張,reservation,予約,I made a reservation for two nights.,2泊の予約をしました。
+s600,旅行・出張,accommodation,宿泊施設,The price includes accommodation.,料金には宿泊が含まれています。
+s600,旅行・出張,itinerary,旅程表,Here is your travel itinerary.,こちらが旅程表です。
+s600,旅行・出張,check out,チェックアウトする,Check out time is 11 a.m.,チェックアウトは午前11時です。
+s600,旅行・出張,front desk,フロント,Please ask at the front desk.,フロントでお尋ねください。
+s600,旅行・出張,round-trip ticket,往復切符,I bought a round-trip ticket.,往復切符を買いました。
+s600,旅行・出張,one-way,片道の,A one-way ticket costs 30 dollars.,片道切符は30ドルです。
+s600,旅行・出張,reimburse,払い戻す・経費を精算する,The company will reimburse your travel costs.,会社が交通費を精算します。
+s600,旅行・出張,expense,費用・経費,Keep a record of your expenses.,経費の記録をとっておいてください。
+s600,旅行・出張,travel agency,旅行代理店,I booked the trip through a travel agency.,旅行代理店で旅行を予約しました。
+s600,旅行・出張,book,予約する,I booked a hotel near the station.,駅の近くのホテルを予約しました。
+s600,旅行・出張,commute,通勤する・通勤,My commute takes an hour.,通勤に1時間かかります。
+s600,旅行・出張,shuttle bus,送迎バス,A shuttle bus runs to the airport.,空港まで送迎バスが出ています。
+s600,旅行・出張,layover,乗り継ぎ待ち,We have a two-hour layover in Dubai.,ドバイで2時間の乗り継ぎ待ちがあります。
+s600,求人・採用,job opening,求人・欠員,There is a job opening in sales.,営業部に求人があります。
+s600,求人・採用,vacancy,欠員・空室,We have a vacancy for an engineer.,技術者の欠員があります。
+s600,求人・採用,applicant,応募者,We had 50 applicants.,50人の応募者がいました。
+s600,求人・採用,candidate,候補者,He is the best candidate for the job.,彼はその仕事に最適な候補者です。
+s600,求人・採用,résumé,履歴書,Please send your résumé by e-mail.,履歴書をメールで送ってください。
+s600,求人・採用,cover letter,添え状,Attach a cover letter to your résumé.,履歴書に添え状を付けてください。
+s600,求人・採用,qualified,資格のある・適任の,She is highly qualified for this role.,彼女はこの役割に十分ふさわしい人です。
+s600,求人・採用,qualification,資格,What qualifications do you have?,どんな資格をお持ちですか。
+s600,求人・採用,training,研修,New employees receive one week of training.,新入社員は1週間の研修を受けます。
+s600,求人・採用,full-time,常勤の,This is a full-time position.,これは常勤の職です。
+s600,求人・採用,part-time,非常勤の,I work part-time at a café.,私はカフェでパートとして働いています。
+s600,求人・採用,benefits,福利厚生,The job offers good benefits.,その仕事は福利厚生が充実しています。
+s600,求人・採用,reference,推薦状・照会先,Please provide two references.,照会先を2つ挙げてください。
+s600,求人・採用,requirement,必要条件,A driver's license is a requirement.,運転免許が必要条件です。
+s600,求人・採用,recruit,採用する,We plan to recruit ten engineers.,技術者を10人採用する予定です。
+s600,求人・採用,orientation,説明会・新人研修,Orientation will be held on Monday.,説明会は月曜日に行われます。
+s600,求人・採用,job description,職務内容,Please read the job description carefully.,職務内容をよく読んでください。
+s600,求人・採用,background,経歴,She has a background in finance.,彼女には金融の経歴があります。
+s600,求人・採用,trainee,研修生,The trainees start work in April.,研修生は4月に仕事を始めます。
+s600,求人・採用,wage,賃金,The minimum wage went up this year.,今年は最低賃金が上がりました。
+s600,重要動詞,launch,開始する・発売する,They will launch a new product in June.,彼らは6月に新製品を発売します。
+s600,重要動詞,announce,発表する,The company announced a new plan.,会社は新しい計画を発表しました。
+s600,重要動詞,expand,拡大する,The company plans to expand overseas.,その会社は海外への拡大を計画しています。
+s600,重要動詞,install,設置する,A new system was installed last week.,先週新しいシステムが導入されました。
+s600,重要動詞,ensure,確実にする,Please ensure that the door is locked.,ドアに鍵がかかっているか必ず確認してください。
+s600,重要動詞,review,見直す・検討する,Please review the contract carefully.,契約書を注意深く見直してください。
+s600,重要動詞,obtain,手に入れる,You must obtain a permit first.,まず許可を得なければなりません。
+s600,重要動詞,indicate,示す,The survey indicates that customers are happy.,調査は顧客が満足していることを示しています。
+s600,重要動詞,greet,あいさつする・出迎える,Staff greeted the guests at the door.,スタッフが入り口で客を出迎えました。
+s600,重要動詞,inspect,点検する,They inspect the machines every month.,機械は毎月点検されます。
+s600,重要動詞,cater,料理を提供する,A local restaurant will cater the party.,地元のレストランがパーティーの料理を用意します。
+s600,重要動詞,load,積む,They are loading boxes onto the truck.,彼らはトラックに箱を積んでいます。
+s600,重要動詞,unload,荷を降ろす,Workers are unloading the shipment.,作業員が荷物を降ろしています。
+s600,重要動詞,stack,積み重ねる,Chairs are stacked against the wall.,いすが壁際に積み重ねられています。
+s600,重要動詞,lean,立てかける・寄りかかる,A ladder is leaning against the wall.,はしごが壁に立てかけてあります。
+s600,重要動詞,hang,掛ける・掛かっている,A picture is hanging on the wall.,壁に絵が掛かっています。
+s600,重要動詞,face,〜の方を向く,The chairs are facing the stage.,いすは舞台の方を向いています。
+s600,重要動詞,examine,調べる,The doctor is examining a patient.,医師が患者を診察しています。
+s600,重要動詞,browse,（商品を）見て回る,She is browsing in a bookstore.,彼女は書店で本を見て回っています。
+s600,重要動詞,sweep,掃く,A man is sweeping the floor.,男性が床を掃いています。
+s600,重要動詞,water,水をやる,She is watering the plants.,彼女は植物に水をやっています。
+s600,重要動詞,lead,導く・つながる,This road leads to the station.,この道は駅に通じています。
+s600,重要動詞,admit,認める,He admitted his mistake.,彼は自分の間違いを認めました。
+s600,重要動詞,assist,手伝う,Our staff will assist you.,スタッフがお手伝いします。
+s600,重要動詞,clarify,明確にする,Could you clarify this point?,この点を明確にしていただけますか。
+s600,重要動詞,deal with,対処する,I'll deal with the problem.,その問題には私が対処します。
+s600,重要動詞,figure out,解決する・理解する,I can't figure out this machine.,この機械の使い方がわかりません。
+s600,重要動詞,drop off,届ける・降ろす,Can you drop off the package?,荷物を届けてもらえますか。
+s600,重要動詞,put away,片付ける,Please put away the tools.,道具を片付けてください。
+s600,重要動詞,turn in,提出する,Please turn in your form by Friday.,金曜日までに用紙を提出してください。
+s600,重要形容詞・副詞,monthly,毎月の,Please check the monthly report.,月次報告書を確認してください。
+s600,重要形容詞・副詞,quarterly,四半期ごとの,We publish a quarterly newsletter.,四半期ごとにニュースレターを発行しています。
+s600,重要形容詞・副詞,lightweight,軽量の,This laptop is very lightweight.,このノートパソコンはとても軽いです。
+s600,重要形容詞・副詞,spare,予備の,Do you have a spare key?,予備の鍵はありますか。
+s600,重要形容詞・副詞,specific,具体的な・特定の,Could you be more specific?,もっと具体的に言っていただけますか。
+s600,重要形容詞・副詞,following,次の,We moved the following week.,その翌週に引っ越しました。
+s600,重要形容詞・副詞,latest,最新の,This is our latest model.,これが当社の最新モデルです。
+s600,重要形容詞・副詞,expired,期限切れの,My card has expired.,カードの期限が切れています。
+s600,重要形容詞・副詞,overseas,海外の・海外へ,He was sent overseas for work.,彼は仕事で海外に派遣されました。
+s600,重要形容詞・副詞,immediately,すぐに,Please call me immediately.,すぐに電話してください。
+s600,重要形容詞・副詞,currently,現在,He is currently on vacation.,彼は現在休暇中です。
+s600,重要形容詞・副詞,recently,最近,I recently moved to Nagoya.,最近名古屋に引っ越しました。
+s600,重要形容詞・副詞,approximately,およそ,The trip takes approximately two hours.,移動はおよそ2時間かかります。
+s600,重要形容詞・副詞,unfortunately,あいにく,Unfortunately the item is sold out.,あいにくその商品は売り切れです。
+s600,重要形容詞・副詞,frequently,頻繁に,This train is frequently late.,この電車はよく遅れます。
+s600,重要形容詞・副詞,shortly,まもなく,The bus will arrive shortly.,バスはまもなく到着します。
+s600,重要形容詞・副詞,directly,直接に,Please contact me directly.,直接私に連絡してください。
+s600,重要形容詞・副詞,separately,別々に,The items will be shipped separately.,商品は別々に発送されます。
+s600,重要形容詞・副詞,ahead of schedule,予定より早く,We finished ahead of schedule.,予定より早く終わりました。
+s600,重要形容詞・副詞,on short notice,急な知らせで,Thank you for coming on short notice.,急なお願いにもかかわらず来てくださりありがとうございます。
+s730,経営・企業,firm,会社・事務所,She works for a law firm.,彼女は法律事務所で働いています。
+s730,経営・企業,corporation,法人・企業,It is a large international corporation.,それは大きな国際企業です。
+s730,経営・企業,executive,重役・経営幹部,The executives met to discuss the budget.,重役たちが予算を話し合うために集まりました。
+s730,経営・企業,board of directors,取締役会,The board of directors approved the plan.,取締役会はその計画を承認しました。
+s730,経営・企業,shareholder,株主,The shareholders' meeting is next week.,株主総会は来週です。
+s730,経営・企業,merger,合併,The merger was announced yesterday.,合併が昨日発表されました。
+s730,経営・企業,acquire,買収する・獲得する,The company acquired a small software firm.,その会社は小さなソフト会社を買収しました。
+s730,経営・企業,subsidiary,子会社,This is a subsidiary of a Japanese company.,ここは日本企業の子会社です。
+s730,経営・企業,competitor,競合他社・競争相手,Our competitors lowered their prices.,競合他社が値下げしました。
+s730,経営・企業,industry,業界・産業,He has worked in the travel industry for years.,彼は長年旅行業界で働いてきました。
+s730,経営・企業,strategy,戦略,We need a new sales strategy.,新しい販売戦略が必要です。
+s730,経営・企業,objective,目標,Our main objective is to increase sales.,私たちの主な目標は売上を伸ばすことです。
+s730,経営・企業,policy,方針・規定,Please read our refund policy.,当社の返金規定をお読みください。
+s730,経営・企業,restructure,再編する,The company plans to restructure its departments.,会社は部署を再編する予定です。
+s730,経営・企業,headquartered,本社を置いている,The firm is headquartered in Singapore.,その会社はシンガポールに本社を置いています。
+s730,経営・企業,found,設立する,The company was founded in 1985.,その会社は1985年に設立されました。
+s730,経営・企業,establishment,施設・設立,The hotel is a well-known establishment.,そのホテルはよく知られた施設です。
+s730,経営・企業,relocate,移転する,Our office will relocate next spring.,当社の事務所は来春移転します。
+s730,経営・企業,workforce,全従業員・労働力,The company plans to grow its workforce.,会社は従業員数を増やす計画です。
+s730,経営・企業,personnel,人員・人事部,Please contact the personnel department.,人事部に連絡してください。
+s730,経理・財務,budget proposal,予算案,The budget proposal was approved.,予算案が承認されました。
+s730,経理・財務,revenue,収益・歳入,Revenue rose by 5 percent.,収益は5％増えました。
+s730,経理・財務,profit,利益,The company made a large profit.,その会社は大きな利益を上げました。
+s730,経理・財務,loss,損失,The store reported a loss this quarter.,その店は今四半期に損失を計上しました。
+s730,経理・財務,earnings,収益・利益,Quarterly earnings rose sharply.,四半期の収益が急増しました。
+s730,経理・財務,fiscal year,会計年度,The fiscal year ends in March.,会計年度は3月に終わります。
+s730,経理・財務,accounting,経理・会計,She is in charge of accounting.,彼女は経理を担当しています。
+s730,経理・財務,audit,会計監査,The annual audit starts next week.,年次監査は来週始まります。
+s730,経理・財務,installment,分割払い（の1回分）,You can pay in monthly installments.,毎月の分割払いができます。
+s730,経理・財務,due,期限が来た・支払うべき,The rent is due on the first.,家賃は1日が支払期限です。
+s730,経理・財務,overdue,期限を過ぎた,This bill is two weeks overdue.,この請求書は支払期限を2週間過ぎています。
+s730,経理・財務,balance,残高,Please check your account balance.,口座の残高を確認してください。
+s730,経理・財務,transaction,取引,The bank charges a fee for each transaction.,その銀行は取引ごとに手数料を取ります。
+s730,経理・財務,funding,資金・資金提供,The project received government funding.,その事業は政府の資金提供を受けました。
+s730,経理・財務,investment,投資,This is a good long-term investment.,これは長期的によい投資です。
+s730,経理・財務,cost-effective,費用対効果の高い,This is a cost-effective solution.,これは費用対効果の高い解決策です。
+s730,経理・財務,financial,財務の・金融の,Please send me the financial report.,財務報告書を送ってください。
+s730,経理・財務,figure,数字,The sales figures look good.,売上の数字はよさそうです。
+s730,経理・財務,spending,支出,We need to cut spending.,支出を減らす必要があります。
+s730,経理・財務,deduct,差し引く,Tax is deducted from your salary.,税金は給料から差し引かれます。
+s730,製造・物流,manufacture,製造する,The factory manufactures car parts.,その工場は自動車部品を製造しています。
+s730,製造・物流,manufacturer,製造業者・メーカー,Contact the manufacturer for repairs.,修理はメーカーに連絡してください。
+s730,製造・物流,production,生産,Production will start in April.,生産は4月に始まります。
+s730,製造・物流,assembly line,組み立てライン,He works on the assembly line.,彼は組み立てラインで働いています。
+s730,製造・物流,plant,工場,The company built a new plant in Thailand.,その会社はタイに新しい工場を建てました。
+s730,製造・物流,warehouse,倉庫,The goods are stored in the warehouse.,商品は倉庫に保管されています。
+s730,製造・物流,inventory,在庫（目録）,We check the inventory every month.,毎月在庫を確認しています。
+s730,製造・物流,supplier,供給業者・仕入れ先,We changed our paper supplier.,紙の仕入れ先を変えました。
+s730,製造・物流,distribute,配布する・流通させる,The products are distributed across Asia.,製品はアジア全域に流通しています。
+s730,製造・物流,logistics,物流,She works in logistics.,彼女は物流の仕事をしています。
+s730,製造・物流,freight,貨物,The freight will arrive by ship.,貨物は船で届きます。
+s730,製造・物流,cargo,積み荷,The cargo was loaded onto the truck.,積み荷がトラックに載せられました。
+s730,製造・物流,quality control,品質管理,Quality control is very important here.,ここでは品質管理がとても重要です。
+s730,製造・物流,defective,欠陥のある,We will replace any defective items.,欠陥品はすべて交換いたします。
+s730,製造・物流,equipment,設備・機器,The lab has modern equipment.,その研究室には最新の機器があります。
+s730,製造・物流,machinery,機械類,The factory bought new machinery.,工場は新しい機械を購入しました。
+s730,製造・物流,output,生産高,Output increased by 20 percent.,生産高は20％増えました。
+s730,製造・物流,capacity,生産能力・収容能力,The plant is running at full capacity.,工場はフル稼働しています。
+s730,製造・物流,courier,宅配業者,The documents were sent by courier.,書類は宅配便で送られました。
+s730,製造・物流,track,追跡する,You can track your package online.,荷物はオンラインで追跡できます。
+s730,契約・取引,contractor,請負業者,We hired a contractor to fix the roof.,屋根の修理のため業者を雇いました。
+s730,契約・取引,agreement,合意・協定,Both sides reached an agreement.,双方が合意に達しました。
+s730,契約・取引,terms,条件,Please read the terms carefully.,条件をよく読んでください。
+s730,契約・取引,negotiate,交渉する,We negotiated a lower price.,交渉して値下げしてもらいました。
+s730,契約・取引,deal,取引,We made a deal with a new partner.,新しい取引先と取引をまとめました。
+s730,契約・取引,renew,更新する,I need to renew my contract.,契約を更新する必要があります。
+s730,契約・取引,expire,期限が切れる,My passport expires next month.,私のパスポートは来月期限が切れます。
+s730,契約・取引,valid,有効な,This ticket is valid for one year.,このチケットは1年間有効です。
+s730,契約・取引,sign,署名する,Please sign at the bottom.,一番下に署名してください。
+s730,契約・取引,signature,署名,We need your signature here.,ここにご署名が必要です。
+s730,契約・取引,vendor,販売業者・業者,We are looking for a new vendor.,新しい業者を探しています。
+s730,契約・取引,partnership,提携,We formed a partnership with a local firm.,地元企業と提携しました。
+s730,契約・取引,proposal,提案（書）,The client accepted our proposal.,顧客は当社の提案を受け入れました。
+s730,契約・取引,approve,承認する,The manager approved my request.,部長が私の申請を承認しました。
+s730,契約・取引,approval,承認,We are waiting for approval.,承認待ちです。
+s730,契約・取引,lease,賃貸借契約・賃借する,We lease our office space.,事務所のスペースは賃借しています。
+s730,契約・取引,real estate agent,不動産業者,A real estate agent showed us the office.,不動産業者が事務所を案内してくれました。
+s730,契約・取引,bid,入札・入札する,Three companies made bids for the project.,3社がその事業に入札しました。
+s730,契約・取引,obligation,義務,We have an obligation to protect customer data.,私たちには顧客データを守る義務があります。
+s730,契約・取引,binding,拘束力のある,This contract is legally binding.,この契約は法的拘束力があります。
+s730,マーケティング,marketing,マーケティング・販売促進,She works in the marketing department.,彼女はマーケティング部で働いています。
+s730,マーケティング,advertise,広告する,We advertise on social media.,当社はSNSで広告を出しています。
+s730,マーケティング,advertisement,広告,I saw the advertisement in the newspaper.,新聞でその広告を見ました。
+s730,マーケティング,campaign,（宣伝などの）活動,The ad campaign was a big success.,広告キャンペーンは大成功でした。
+s730,マーケティング,sponsor,後援する・スポンサー,A local bank sponsors the event.,地元の銀行がそのイベントを後援しています。
+s730,マーケティング,promotional,販売促進の,We sent out promotional e-mails.,販促メールを送りました。
+s730,マーケティング,target,対象・目標とする,The product targets young people.,その製品は若者を対象にしています。
+s730,マーケティング,consumer,消費者,Consumers want lower prices.,消費者はもっと安い価格を求めています。
+s730,マーケティング,market research,市場調査,We conducted market research in Europe.,ヨーロッパで市場調査を行いました。
+s730,マーケティング,trend,傾向,This is a new trend in fashion.,これはファッションの新しい傾向です。
+s730,マーケティング,demand,需要・要求する,Demand for electric cars is growing.,電気自動車の需要が伸びています。
+s730,マーケティング,supply,供給・供給する,Supply cannot meet demand.,供給が需要に追いつきません。
+s730,マーケティング,logo,ロゴ,The company changed its logo.,その会社はロゴを変えました。
+s730,マーケティング,publicity,宣伝・評判,The event got a lot of publicity.,そのイベントは大きな話題になりました。
+s730,マーケティング,brochure,パンフレット,Please take a brochure.,パンフレットをお取りください。
+s730,マーケティング,sample,見本・試供品,We are giving out free samples.,無料の試供品を配っています。
+s730,マーケティング,feature,特徴・特集する,This phone has many new features.,この電話には新しい機能がたくさんあります。
+s730,マーケティング,endorse,推奨する・支持する,A famous athlete endorses the drink.,有名な選手がその飲み物を推奨しています。
+s730,マーケティング,exhibit,展示する・展示品,Our products will be exhibited at the trade show.,当社の製品は見本市に出展されます。
+s730,マーケティング,trade show,見本市,We met many buyers at the trade show.,見本市で多くのバイヤーに会いました。
+s730,施設・設備,renovate,改装する,The lobby is being renovated.,ロビーは改装中です。
+s730,施設・設備,renovation,改装,The renovation will take three months.,改装には3か月かかります。
+s730,施設・設備,remodel,改装する,They are remodeling the kitchen.,彼らは台所を改装しています。
+s730,施設・設備,maintenance,保守・点検,The system is down for maintenance.,システムは保守点検のため停止中です。
+s730,施設・設備,malfunction,故障・不調,There was a malfunction in the air conditioner.,エアコンが故障しました。
+s730,施設・設備,repairperson,修理工,A repairperson will come tomorrow.,明日修理の人が来ます。
+s730,施設・設備,premises,敷地・構内,Smoking is not allowed on the premises.,敷地内は禁煙です。
+s730,施設・設備,lobby,ロビー,Let's meet in the lobby.,ロビーで会いましょう。
+s730,施設・設備,parking garage,立体駐車場,The parking garage is next to the hotel.,立体駐車場はホテルの隣にあります。
+s730,施設・設備,elevator,エレベーター,The elevator is near the front desk.,エレベーターはフロントの近くにあります。
+s730,施設・設備,vacant,空いている,There are two vacant rooms.,空室が2部屋あります。
+s730,施設・設備,occupy,占める・使用する,The meeting room is occupied now.,会議室は今使用中です。
+s730,施設・設備,tenant,入居者・テナント,The building has ten tenants.,そのビルには10のテナントが入っています。
+s730,施設・設備,property,不動産・物件,They bought a property near the station.,彼らは駅の近くに物件を買いました。
+s730,施設・設備,utility,（電気・ガス・水道などの）公共料金,Utilities are included in the rent.,公共料金は家賃に含まれています。
+s730,施設・設備,inspection,点検・検査,The building passed the safety inspection.,その建物は安全点検に合格しました。
+s730,施設・設備,security,警備・安全,Please show your ID to security.,警備員に身分証を見せてください。
+s730,施設・設備,access,利用（する権利）・接近,Employees have access to the gym.,従業員はジムを利用できます。
+s730,施設・設備,layout,配置・設計,I like the layout of the new office.,新しい事務所の配置が気に入っています。
+s730,施設・設備,spacious,広々とした,The new lobby is spacious and bright.,新しいロビーは広くて明るいです。
+s730,重要動詞,implement,実行する,We will implement the new system in May.,5月に新しいシステムを導入します。
+s730,重要動詞,conduct,行う,We conducted a customer survey.,顧客調査を行いました。
+s730,重要動詞,evaluate,評価する,We evaluate employees every year.,従業員は毎年評価されます。
+s730,重要動詞,assess,評価する・査定する,We need to assess the risks.,リスクを評価する必要があります。
+s730,重要動詞,analyze,分析する,She analyzed the sales data.,彼女は売上データを分析しました。
+s730,重要動詞,allocate,割り当てる,We allocated more money to marketing.,マーケティングにより多くの予算を割り当てました。
+s730,重要動詞,coordinate,調整する,She coordinates the schedules of all teams.,彼女は全チームの予定を調整しています。
+s730,重要動詞,oversee,監督する,He oversees the construction project.,彼はその建設事業を監督しています。
+s730,重要動詞,supervise,監督する,She supervises ten workers.,彼女は10人の作業員を監督しています。
+s730,重要動詞,assign,割り当てる,I was assigned to the new project.,私は新しいプロジェクトに配属されました。
+s730,重要動詞,delegate,任せる,A good manager delegates work.,よい管理者は仕事を任せます。
+s730,重要動詞,anticipate,予期する,We anticipate strong sales next year.,来年は好調な売上を見込んでいます。
+s730,重要動詞,specialize,専門にする,The firm specializes in web design.,その会社はウェブデザインを専門にしています。
+s730,重要動詞,exceed,超える,Sales exceeded our goal.,売上は目標を上回りました。
+s730,重要動詞,decline,減少する・断る,Sales declined last month.,先月は売上が減少しました。
+s730,重要動詞,fluctuate,変動する,Prices fluctuate every day.,価格は毎日変動します。
+s730,重要動詞,boost,増やす・高める,The campaign boosted sales.,そのキャンペーンで売上が伸びました。
+s730,重要動詞,retain,保持する・引き止める,We want to retain good employees.,優秀な従業員を引き止めたいです。
+s730,重要動詞,accommodate,収容する・応じる,The hall can accommodate 500 people.,そのホールは500人収容できます。
+s730,重要動詞,comply,従う,All staff must comply with the rules.,全職員は規則に従わなければなりません。
+s730,重要動詞,verify,確認する・検証する,Please verify your e-mail address.,メールアドレスを確認してください。
+s730,重要動詞,modify,修正する,We modified the design slightly.,デザインを少し修正しました。
+s730,重要動詞,revise,改訂する,Please revise the report.,報告書を修正してください。
+s730,重要動詞,consult,相談する・参照する,Please consult the manual first.,まず説明書を参照してください。
+s730,重要動詞,enhance,高める,The new software enhances security.,新しいソフトは安全性を高めます。
+s730,重要動詞,facilitate,促進する・容易にする,The new tool facilitates teamwork.,新しいツールはチームワークを促進します。
+s730,重要動詞,secure,確保する,We secured funding for the project.,その事業の資金を確保しました。
+s730,重要動詞,undergo,受ける・経験する,The building will undergo repairs.,その建物は修理が行われます。
+s730,重要動詞,prioritize,優先する,We need to prioritize safety.,安全を優先する必要があります。
+s730,重要動詞,inquire,問い合わせる,I'm calling to inquire about the job.,その仕事について問い合わせたくてお電話しました。
+s730,重要形容詞・副詞,eligible,資格のある,You are eligible for a discount.,割引を受ける資格があります。
+s730,重要形容詞・副詞,mandatory,義務的な,Attendance is mandatory.,出席は必須です。
+s730,重要形容詞・副詞,optional,任意の,The tour is optional.,そのツアーは任意参加です。
+s730,重要形容詞・副詞,extensive,広範囲の,She has extensive experience in sales.,彼女は営業の幅広い経験があります。
+s730,重要形容詞・副詞,reliable,信頼できる,We need a reliable supplier.,信頼できる仕入れ先が必要です。
+s730,重要形容詞・副詞,affordable,手頃な価格の,The hotel offers affordable rooms.,そのホテルは手頃な価格の部屋を提供しています。
+s730,重要形容詞・副詞,complimentary,無料の,Complimentary drinks are served.,無料の飲み物が提供されます。
+s730,重要形容詞・副詞,temporary,一時的な,This is a temporary job.,これは臨時の仕事です。
+s730,重要形容詞・副詞,permanent,永続的な・常勤の,She got a permanent position.,彼女は正社員の職を得ました。
+s730,重要形容詞・副詞,preliminary,予備の・準備の,These are preliminary results.,これらは暫定的な結果です。
+s730,重要形容詞・副詞,upcoming,今度の,Please prepare for the upcoming meeting.,今度の会議の準備をしてください。
+s730,重要形容詞・副詞,outstanding,優れた・未払いの,She did outstanding work this year.,彼女は今年すばらしい仕事をしました。
+s730,重要形容詞・副詞,accurate,正確な,Please make sure the data is accurate.,データが正確か確かめてください。
+s730,重要形容詞・副詞,comprehensive,包括的な,We offer a comprehensive training program.,包括的な研修プログラムを用意しています。
+s730,重要形容詞・副詞,considerable,かなりの,It took a considerable amount of time.,かなりの時間がかかりました。
+s730,重要形容詞・副詞,promptly,迅速に・時間どおりに,The meeting will start promptly at nine.,会議は9時ちょうどに始まります。
+s730,重要形容詞・副詞,previously,以前に,She previously worked in Canada.,彼女は以前カナダで働いていました。
+s730,重要形容詞・副詞,significantly,大幅に,Costs increased significantly.,コストが大幅に増えました。
+s730,重要形容詞・副詞,tentatively,仮に,The meeting is tentatively set for Friday.,会議は仮に金曜日に設定されています。
+s730,重要形容詞・副詞,accordingly,それに応じて,Plans changed and we acted accordingly.,計画が変わり、それに応じて行動しました。
+s860,ビジネス上級,initiative,新たな取り組み・主体性,The company started a new recycling initiative.,会社は新しいリサイクルの取り組みを始めました。
+s860,ビジネス上級,incentive,奨励金・動機,Employees receive incentives for good results.,従業員は好成績に対して奨励金を受け取ります。
+s860,ビジネス上級,milestone,節目・重要な段階,The project reached an important milestone.,プロジェクトは重要な節目に達しました。
+s860,ビジネス上級,benchmark,基準,This result is a new benchmark for the industry.,この結果は業界の新しい基準です。
+s860,ビジネス上級,stakeholder,利害関係者,We must consider all stakeholders.,すべての利害関係者を考慮しなければなりません。
+s860,ビジネス上級,expertise,専門知識,We need her expertise in law.,彼女の法律の専門知識が必要です。
+s860,ビジネス上級,prospect,見込み・見込み客,The prospects for growth are good.,成長の見込みはよいです。
+s860,ビジネス上級,venture,（新）事業・冒険的事業,The new venture was very risky.,その新事業はとても危険でした。
+s860,ビジネス上級,consolidate,統合する・強化する,They consolidated two offices into one.,彼らは2つの事務所を1つに統合しました。
+s860,ビジネス上級,streamline,合理化する,We streamlined the ordering process.,注文の手続きを合理化しました。
+s860,ビジネス上級,outsource,外部委託する,They outsource customer support.,彼らは顧客サポートを外部委託しています。
+s860,ビジネス上級,phase,段階,The first phase of the project is complete.,プロジェクトの第1段階が完了しました。
+s860,ビジネス上級,feasibility,実現可能性,We are doing a feasibility study.,実現可能性の調査をしています。
+s860,ビジネス上級,overhead,間接費・諸経費,Moving online reduced our overhead.,オンラインへの移行で諸経費が減りました。
+s860,ビジネス上級,turnover,離職率・売上高,The company has a high staff turnover.,その会社は離職率が高いです。
+s860,ビジネス上級,morale,士気,Team morale is high this year.,今年はチームの士気が高いです。
+s860,ビジネス上級,tenure,在職期間,During his tenure sales doubled.,彼の在任中に売上は倍になりました。
+s860,ビジネス上級,successor,後任者,Who will be her successor?,彼女の後任は誰になりますか。
+s860,ビジネス上級,predecessor,前任者,My predecessor left detailed notes.,前任者が詳しいメモを残してくれました。
+s860,ビジネス上級,inaugural,最初の・就任の,The inaugural event was held in Kobe.,最初のイベントは神戸で開かれました。
+s860,法務・規則,regulation,規則・規制,New safety regulations take effect in July.,新しい安全規則が7月に施行されます。
+s860,法務・規則,compliance,（法令）遵守,Compliance with the law is essential.,法令遵守は不可欠です。
+s860,法務・規則,legislation,法律・立法,The new legislation affects small businesses.,新しい法律は中小企業に影響します。
+s860,法務・規則,authorize,許可する・権限を与える,Only managers can authorize refunds.,返金を許可できるのは管理者だけです。
+s860,法務・規則,authorization,許可,You need authorization to enter this area.,この区域に入るには許可が必要です。
+s860,法務・規則,permit,許可証・許可する,You need a permit to park here.,ここに駐車するには許可証が必要です。
+s860,法務・規則,prohibit,禁止する,Smoking is prohibited in the building.,建物内での喫煙は禁止されています。
+s860,法務・規則,restriction,制限,There are restrictions on carry-on bags.,機内持ち込み手荷物には制限があります。
+s860,法務・規則,liability,法的責任,The company accepted liability for the accident.,会社はその事故の責任を認めました。
+s860,法務・規則,clause,条項,Please read clause 5 of the contract.,契約書の第5条を読んでください。
+s860,法務・規則,amendment,修正・改正,The board approved an amendment to the rules.,取締役会は規則の改正を承認しました。
+s860,法務・規則,dispute,紛争・論争,The dispute was settled out of court.,その争いは示談で解決しました。
+s860,法務・規則,confidential,機密の,This information is confidential.,この情報は機密です。
+s860,法務・規則,disclose,開示する,We cannot disclose customer information.,顧客情報を開示することはできません。
+s860,法務・規則,enforce,施行する・実施する,The city will enforce the new parking rules.,市は新しい駐車規則を実施します。
+s860,法務・規則,adhere to,〜を守る,All staff must adhere to the dress code.,全職員は服装規定を守らなければなりません。
+s860,法務・規則,in accordance with,〜に従って,The work was done in accordance with the plan.,作業は計画どおりに行われました。
+s860,法務・規則,violation,違反,This is a violation of company policy.,これは会社の方針への違反です。
+s860,法務・規則,exempt,免除された,Small businesses are exempt from the tax.,中小企業はその税を免除されています。
+s860,法務・規則,jurisdiction,管轄,This case is outside our jurisdiction.,この件は私たちの管轄外です。
+s860,財務・投資,asset,資産,The company sold some of its assets.,その会社は資産の一部を売却しました。
+s860,財務・投資,fiscal,財政の・会計の,The fiscal report is due next week.,会計報告書の期限は来週です。
+s860,財務・投資,dividend,配当,Shareholders will receive a dividend.,株主は配当を受け取ります。
+s860,財務・投資,equity,株式・自己資本,The investors bought equity in the startup.,投資家たちはそのスタートアップの株式を買いました。
+s860,財務・投資,portfolio,（投資の）組み合わせ・作品集,She has a diverse investment portfolio.,彼女は多様な投資の組み合わせを持っています。
+s860,財務・投資,collateral,担保,The house was used as collateral for the loan.,家がローンの担保にされました。
+s860,財務・投資,mortgage,住宅ローン,They paid off their mortgage.,彼らは住宅ローンを完済しました。
+s860,財務・投資,interest rate,金利,The bank raised its interest rates.,銀行が金利を上げました。
+s860,財務・投資,inflation,インフレ・物価上昇,Inflation is rising this year.,今年は物価が上昇しています。
+s860,財務・投資,deficit,赤字・不足,The government has a large budget deficit.,政府は大きな財政赤字を抱えています。
+s860,財務・投資,surplus,黒字・余剰,There was a surplus of 2 million dollars.,200万ドルの黒字がありました。
+s860,財務・投資,projection,予測,Sales projections for next year are positive.,来年の売上予測は明るいです。
+s860,財務・投資,forecast,予測・予測する,The forecast shows steady growth.,予測では安定した成長が見込まれています。
+s860,財務・投資,lucrative,もうかる,It was a lucrative contract.,それはもうかる契約でした。
+s860,財務・投資,expenditure,支出・経費,Capital expenditure increased this year.,今年は設備投資が増えました。
+s860,財務・投資,reimbursement,払い戻し・精算,Submit receipts for reimbursement.,精算のために領収書を提出してください。
+s860,財務・投資,remittance,送金,Please confirm the remittance.,送金を確認してください。
+s860,財務・投資,solvent,支払い能力のある,The company is still solvent.,その会社はまだ支払い能力があります。
+s860,財務・投資,volatile,変動の激しい,The stock market is volatile.,株式市場は変動が激しいです。
+s860,財務・投資,appraisal,査定・評価,The house needs an appraisal before the sale.,売却前に家の査定が必要です。
+s860,交渉・提案,counteroffer,対案・反対提案,The buyer made a counteroffer.,買い手は対案を出しました。
+s860,交渉・提案,compromise,妥協・妥協する,Both sides agreed to a compromise.,双方が妥協に同意しました。
+s860,交渉・提案,concession,譲歩,We made several concessions.,私たちはいくつか譲歩しました。
+s860,交渉・提案,consensus,合意・総意,The team reached a consensus.,チームは合意に達しました。
+s860,交渉・提案,leverage,影響力・強み,We have little leverage in this deal.,この取引で私たちが持つ強みはほとんどありません。
+s860,交渉・提案,mutually,相互に,We found a mutually beneficial solution.,互いに利益のある解決策を見つけました。
+s860,交渉・提案,tentative,仮の,We have a tentative agreement.,仮の合意ができています。
+s860,交渉・提案,finalize,最終決定する,We will finalize the contract next week.,来週契約を最終決定します。
+s860,交渉・提案,stipulate,規定する,The contract stipulates a delivery date.,契約は納期を規定しています。
+s860,交渉・提案,proposition,提案・計画,That is an interesting proposition.,それは興味深い提案です。
+s860,交渉・提案,persuade,説得する,She persuaded the client to sign.,彼女は顧客を説得して署名してもらいました。
+s860,交渉・提案,convince,納得させる,He convinced me to join the team.,彼は私を説得してチームに入らせました。
+s860,交渉・提案,reconsider,考え直す,Please reconsider your decision.,ご決定を考え直してください。
+s860,交渉・提案,proceed,進める・続行する,Shall we proceed with the deal?,取引を進めましょうか。
+s860,交渉・提案,deadlock,行き詰まり,The talks ended in a deadlock.,交渉は行き詰まりに終わりました。
+s860,交渉・提案,flexible,柔軟な,We can be flexible on the price.,価格については柔軟に対応できます。
+s860,交渉・提案,favorable,好都合な・好意的な,We got favorable terms.,有利な条件を得ました。
+s860,交渉・提案,viable,実行可能な,Is this plan financially viable?,この計画は財政的に実行可能ですか。
+s860,交渉・提案,alternative,代わりの・代案,Do you have an alternative plan?,代案はありますか。
+s860,交渉・提案,in exchange for,〜と引き換えに,We offered a discount in exchange for a long contract.,長期契約と引き換えに割引を提示しました。
+s860,上級動詞,expedite,早める・促進する,Can you expedite the shipment?,発送を早めていただけますか。
+s860,上級動詞,procure,調達する,We need to procure more materials.,資材をさらに調達する必要があります。
+s860,上級動詞,commence,始まる・開始する,Construction will commence in June.,工事は6月に始まります。
+s860,上級動詞,adjourn,休会する・延期する,The meeting was adjourned until Monday.,会議は月曜日まで休会になりました。
+s860,上級動詞,endeavor,努力する,We endeavor to serve our customers well.,お客様によいサービスを提供するよう努めています。
+s860,上級動詞,mitigate,和らげる・軽減する,We took steps to mitigate the risk.,リスクを軽減する手段をとりました。
+s860,上級動詞,capitalize on,〜を活用する,We should capitalize on this trend.,この傾向を活用すべきです。
+s860,上級動詞,attribute,〜のせいにする・〜に帰する,She attributes her success to hard work.,彼女は成功を努力のおかげだと考えています。
+s860,上級動詞,designate,指定する,This area is designated for smoking.,この場所は喫煙所に指定されています。
+s860,上級動詞,dispatch,派遣する・発送する,A technician was dispatched to fix it.,修理のため技術者が派遣されました。
+s860,上級動詞,enroll,登録する・入学する,She enrolled in a business course.,彼女はビジネス講座に登録しました。
+s860,上級動詞,fulfill,果たす・満たす,We could not fulfill the order on time.,期限内に注文に応えられませんでした。
+s860,上級動詞,generate,生み出す,The event generated a lot of interest.,そのイベントは大きな関心を生みました。
+s860,上級動詞,incorporate,組み込む,We incorporated your ideas into the plan.,あなたの考えを計画に取り入れました。
+s860,上級動詞,reinforce,強化する,The training reinforced safety rules.,その研修で安全規則が徹底されました。
+s860,上級動詞,refrain from,〜を控える,Please refrain from using your phone.,携帯電話のご使用はお控えください。
+s860,上級動詞,solicit,求める・募る,We are soliciting ideas from staff.,職員からアイデアを募っています。
+s860,上級動詞,surpass,上回る,Profits surpassed last year's record.,利益は昨年の記録を上回りました。
+s860,上級動詞,waive,（権利・料金を）免除する,The bank waived the fee.,銀行は手数料を免除しました。
+s860,上級動詞,withdraw,引き出す・撤回する,He withdrew money from the ATM.,彼はATMでお金を引き出しました。
+s860,上級動詞,augment,増やす,We hired staff to augment our team.,チームを増強するため職員を雇いました。
+s860,上級動詞,culminate,最終的に〜となる,The talks culminated in an agreement.,話し合いは最終的に合意に至りました。
+s860,上級動詞,jeopardize,危うくする,The delay could jeopardize the project.,その遅れはプロジェクトを危うくしかねません。
+s860,上級動詞,overhaul,徹底的に見直す,The company overhauled its pricing system.,その会社は料金体系を全面的に見直しました。
+s860,上級動詞,alleviate,緩和する,The new road will alleviate traffic.,新しい道路は渋滞を緩和するでしょう。
+s860,上級動詞,convene,召集する・集まる,The board will convene next week.,取締役会は来週招集されます。
+s860,上級動詞,diversify,多様化する,The firm plans to diversify its products.,その会社は製品を多様化する計画です。
+s860,上級動詞,deem,〜とみなす,The plan was deemed too expensive.,その計画は高すぎるとみなされました。
+s860,上級動詞,yield,生み出す・もたらす,The investment yielded good returns.,その投資はよい利益をもたらしました。
+s860,上級動詞,adapt,適応する,We adapted quickly to the new market.,新しい市場にすばやく適応しました。
+s860,上級形容詞・副詞,imperative,絶対に必要な,It is imperative that we finish on time.,期限内に終えることが絶対に必要です。
+s860,上級形容詞・副詞,pertinent,関連のある・適切な,Please include all pertinent information.,関連する情報をすべて含めてください。
+s860,上級形容詞・副詞,substantial,相当な・かなりの,We saw a substantial increase in sales.,売上が大幅に増えました。
+s860,上級形容詞・副詞,prestigious,名声のある,He won a prestigious award.,彼は名誉ある賞を受けました。
+s860,上級形容詞・副詞,renowned,有名な,The hotel is renowned for its service.,そのホテルはサービスで有名です。
+s860,上級形容詞・副詞,durable,耐久性のある,These boots are very durable.,このブーツはとても丈夫です。
+s860,上級形容詞・副詞,feasible,実現可能な,Is the plan feasible?,その計画は実現可能ですか。
+s860,上級形容詞・副詞,consecutive,連続した,Sales grew for five consecutive years.,売上は5年連続で伸びました。
+s860,上級形容詞・副詞,subsequent,その後の,Subsequent meetings were shorter.,その後の会議はもっと短くなりました。
+s860,上級形容詞・副詞,prior,前の・事前の,No prior experience is required.,経験は問いません。
+s860,上級形容詞・副詞,adjacent,隣接した,The hotel is adjacent to the station.,そのホテルは駅に隣接しています。
+s860,上級形容詞・副詞,proficient,熟達した,She is proficient in three languages.,彼女は3か国語に堪能です。
+s860,上級形容詞・副詞,diligent,勤勉な,He is a diligent worker.,彼は勤勉な働き手です。
+s860,上級形容詞・副詞,provisionally,暫定的に,The date has been provisionally set.,日程は暫定的に決まっています。
+s860,上級形容詞・副詞,thoroughly,徹底的に,Please check the report thoroughly.,報告書を徹底的に確認してください。
+s860,上級形容詞・副詞,exclusively,もっぱら・独占的に,This offer is exclusively for members.,この特典は会員限定です。
+s860,上級形容詞・副詞,subsequently,その後,He subsequently became the CEO.,彼はその後CEOになりました。
+s860,上級形容詞・副詞,consistently,一貫して,She consistently meets her goals.,彼女は一貫して目標を達成しています。
+s860,上級形容詞・副詞,steadily,着実に,Sales have risen steadily.,売上は着実に伸びています。
+s860,上級形容詞・副詞,sharply,急激に,Prices fell sharply.,価格が急落しました。
+s860,上級形容詞・副詞,predominantly,主に,Our customers are predominantly young.,当社の顧客は主に若者です。
+s860,上級形容詞・副詞,respectively,それぞれ,Tom and Ann are 30 and 35 respectively.,トムとアンはそれぞれ30歳と35歳です。
+s860,上級形容詞・副詞,nevertheless,それにもかかわらず,Sales fell. Nevertheless profits rose.,売上は落ちました。それでも利益は増えました。
+s860,上級形容詞・副詞,notably,特に・著しく,Prices rose notably in the city.,都市部では特に価格が上がりました。
+s860,上級形容詞・副詞,marginally,わずかに,Profits rose marginally.,利益はわずかに増えました。
+s860,上級形容詞・副詞,obsolete,時代遅れの,This model is now obsolete.,この型は今では時代遅れです。
+s860,上級形容詞・副詞,versatile,多用途の・多才な,This is a versatile tool.,これは多用途の道具です。
+s860,上級形容詞・副詞,unprecedented,前例のない,Sales reached an unprecedented level.,売上は前例のない水準に達しました。
+s860,上級形容詞・副詞,meticulous,細心の注意を払った,She is meticulous about details.,彼女は細部にとても気を配ります。
+s860,上級形容詞・副詞,inevitable,避けられない,Some delays are inevitable.,ある程度の遅れは避けられません。
+s860,言い換え・熟語,be accountable for,〜に責任を負う,Managers are accountable for their teams.,管理職は自分のチームに責任を負います。
+s860,言い換え・熟語,on behalf of,〜を代表して,I'm writing on behalf of my company.,会社を代表してご連絡いたします。
+s860,言い換え・熟語,take over,引き継ぐ,She will take over my duties.,彼女が私の業務を引き継ぎます。
+s860,言い換え・熟語,carry out,実行する,We carried out a survey.,調査を実施しました。
+s860,言い換え・熟語,fill in for,〜の代理を務める,Can you fill in for me tomorrow?,明日私の代わりをしてもらえますか。
+s860,言い換え・熟語,look into,調べる,We will look into the problem.,その問題を調べます。
+s860,言い換え・熟語,go over,見直す・検討する,Let's go over the plan again.,もう一度計画を見直しましょう。
+s860,言い換え・熟語,set up,設置する・準備する,Please set up the room for the meeting.,会議のために部屋を準備してください。
+s860,言い換え・熟語,turn down,断る,He turned down the offer.,彼はその申し出を断りました。
+s860,言い換え・熟語,hand in,提出する,Please hand in your report by noon.,正午までに報告書を提出してください。
+s860,言い換え・熟語,call off,中止する,The game was called off due to rain.,試合は雨で中止されました。
+s860,言い換え・熟語,lay off,一時解雇する,The factory laid off 100 workers.,その工場は100人を一時解雇しました。
+s860,言い換え・熟語,keep track of,〜を把握しておく,Keep track of your expenses.,経費を把握しておいてください。
+s860,言い換え・熟語,be eligible for,〜の資格がある,Full-time staff are eligible for bonuses.,常勤職員は賞与を受ける資格があります。
+s860,言い換え・熟語,be subject to,〜を受けやすい・〜の対象となる,Prices are subject to change.,価格は変更されることがあります。
+s860,言い換え・熟語,as of,〜の時点で・〜付けで,As of April 1 the fee will rise.,4月1日付けで料金が上がります。
+s860,言い換え・熟語,in light of,〜を考慮して,In light of the weather the event was canceled.,天候を考慮してイベントは中止されました。
+s860,言い換え・熟語,with regard to,〜に関して,I'm writing with regard to your order.,ご注文の件でご連絡しています。
+s860,言い換え・熟語,prior to,〜より前に,Please arrive prior to 9 a.m.,午前9時より前にお越しください。
+s860,言い換え・熟語,owing to,〜のために,The flight was delayed owing to fog.,霧のため便が遅れました。

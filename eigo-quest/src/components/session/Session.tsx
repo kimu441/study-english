@@ -185,7 +185,7 @@ export default function Session({ items, allCards, onRecord, onExit, composeMode
             reason.label,
             levelLabel(card),
             card.inReviewList && item.reason !== 'review' ? '復習リスト' : null,
-            `${card.deck === 'word' ? `${BOOK_META[card.book].label} 単語` : DECK_META[card.deck].label}・${cardTag(card)}`,
+            `${card.deck === 'word' ? `${BOOK_META[card.book].label} 単語` : `${card.book === 'toeiclr' ? 'TOEIC L&R ' : ''}${DECK_META[card.deck].label}`}・${cardTag(card)}`,
           ]
             .filter(Boolean)
             .join(' ・ ')}

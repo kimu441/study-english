@@ -1,6 +1,6 @@
-# Eigo Quest（TOEIC Bridge 対策）
+# Eigo Quest（TOEIC Bridge・TOEIC L&R 対策）
 
-TOEIC Bridge 対策専用の英語学習ウェブアプリです。単語と瞬間英作文を Duolingo 風の UI で学べます。
+TOEIC Bridge と TOEIC L&R（800点目標）の対策ができる英語学習ウェブアプリです。単語と瞬間英作文を Duolingo 風の UI で学べます。
 収録範囲は中学〜高校卒業レベルです。
 間隔反復システム（SRS）で復習日を自動管理し、学習データはブラウザの LocalStorage に保存します。サーバーは不要です。
 
@@ -10,13 +10,14 @@ TOEIC Bridge 対策専用の英語学習ウェブアプリです。単語と瞬�
 
 | タブ | 内容 |
 | --- | --- |
-| **単語** | 3 つの単語帳から選べます。4 択で、英→日と日→英がランダムに出題されます<br>・**TOEIC Bridge**：頻出単語 500 語（中学 240 語・高校 260 語）<br>・**高校必修800**：高校基礎〜共通テストレベルの重要語 800 語（動詞 300・名詞 300・形容詞・副詞 200）<br>・**マイ単語帳**：自分で登録した単語 |
-| **瞬間英作文** | TOEIC Bridge の場面（オフィス・お店・駅・アナウンスなど）の文 131 文（中学 75 文・高校 56 文）。文法項目ごとのステージに分かれています |
+| **単語** | 4 つの単語帳から選べます。4 択で、英→日と日→英がランダムに出題されます<br>・**TOEIC Bridge**：頻出単語 500 語（中学 240 語・高校 260 語）<br>・**TOEIC L&R**：800点目標の頻出語 500 語（600点 170 語・730点 170 語・860点 160 語）。TOEIC Bridge の単語とは重ならないように選んでいます<br>・**高校必修800**：高校基礎〜共通テストレベルの重要語 800 語（動詞 300・名詞 300・形容詞・副詞 200）<br>・**マイ単語帳**：自分で登録した単語 |
+| **瞬間英作文** | 2 つの教材から選べます<br>・**TOEIC Bridge**：オフィス・お店・駅・アナウンスなどの場面の文 131 文（中学 75 文・高校 56 文）。文法項目ごとのステージ<br>・**TOEIC L&R**：メール・会議・交渉・お知らせなどビジネスの場面の文 90 文（600点・730点・860点 各 30 文） |
 | **復習** | 一度でも間違えた問題、「わからない」「もう一度」「難しい」を押した問題を集めた復習リスト |
 | **計画** | 試験日までのカウントダウン、1 日に必要なクエスト数、網羅率、カレンダー |
 | **記録** | ストリーク・ヒートマップ・正解率・学習ステータス |
 
-- **レベル切り替え**: TOEIC Bridge の単語と瞬間英作文は、それぞれ「中学レベル」「高校レベル」でマップが分かれています。
+- **レベル切り替え**: TOEIC Bridge の単語と瞬間英作文は「中学レベル」「高校レベル」、TOEIC L&R は「600点レベル」「730点レベル」「860点レベル」でマップが分かれています。選んだレベルは Bridge と L&R で別々に覚えます。
+- **TOEIC L&R**: 単語・瞬間英作文ともこのアプリ用に独自に選んだ・作った内容です。市販の単語帳・問題集とは関係ありません。
 - **高校必修800**: このアプリ用に独自に選んだ語です。市販の単語帳（『英単語ターゲット1400』など）の収録語・並び順とは関係ありません。
 - **マイ単語帳**: 手持ちの単語帳の単語などを、自分で登録して学習できます。
   - 「1語追加」: 番号・英語・日本語・例文・例文訳を入力（番号・例文は任意。追加後、番号は自動で 1 つ進みます）
@@ -103,8 +104,10 @@ npm run dev
    ├─ types.ts                       # データ型の定義
    ├─ data/
    │  ├─ toeic-bridge-words.csv      # TOEIC Bridge 単語データ
+   │  ├─ toeic-lr-words.csv          # TOEIC L&R 単語データ
    │  ├─ core-800-words.csv          # 高校必修800 データ
-   │  ├─ toeic-bridge-sentences.csv  # 瞬間英作文データ
+   │  ├─ toeic-bridge-sentences.csv  # 瞬間英作文データ（Bridge）
+   │  ├─ toeic-lr-sentences.csv      # 瞬間英作文データ（L&R）
    │  └─ decks.ts                    # CSV の読み込みとステージ分割
    ├─ lib/
    │  ├─ srs.ts                      # SRS の計算ロジックと日付ユーティリティ
@@ -149,7 +152,7 @@ npm run dev
 
 型定義は `src/types.ts` にあります。
 
-- **Card**: 問題文（日本語）、正解（英語）、別解、解説、カテゴリ、ステージ ID、`deck`（`word`／`composition`）、`book`（`toeic`／`core800`／`custom`）、`level`（`junior`／`senior`）に加えて、学習状態を持ちます。
+- **Card**: 問題文（日本語）、正解（英語）、別解、解説、カテゴリ、ステージ ID、`deck`（`word`／`composition`）、`book`（`toeic`＝Bridge／`toeiclr`＝L&R／`core800`／`custom`）、`level`（`junior`／`senior`／`s600`／`s730`／`s860`）に加えて、学習状態を持ちます。
   - SRS: `interval`（復習間隔・日）、`easeFactor`（易しさ係数）、`repetitions`（連続正解回数）、`nextReviewDate`（次回復習日）、`lapses`（忘却回数）、`totalAttempts` / `totalCorrect`
   - 復習リスト: `inReviewList`（リストに入っているか）、`missCount`（ミス回数）、`reviewStreak`（リスト内での連続正解数）、`missedAt`（最後に間違えた日）
 - **CustomWord**: マイ単語帳の 1 語（番号・英語・日本語・例文・例文訳）。`AppData.customWords` に保存され、「データをリセット」でも消えません。
@@ -191,21 +194,21 @@ SM-2 系の簡易版です。実装は `src/lib/srs.ts` の `calcNextReview` に
 
 ## 問題を追加・編集する
 
-### 単語（`src/data/toeic-bridge-words.csv` / `src/data/core-800-words.csv`）
+### 単語（`src/data/toeic-bridge-words.csv` / `src/data/toeic-lr-words.csv` / `src/data/core-800-words.csv`）
 
 ```csv
 level,category,english,japanese,example,example_ja
 junior,日常生活,kitchen,台所,My mother is cooking in the kitchen.,母は台所で料理をしています。
 ```
 
-### 瞬間英作文（`src/data/toeic-bridge-sentences.csv`）
+### 瞬間英作文（`src/data/toeic-bridge-sentences.csv` / `src/data/toeic-lr-sentences.csv`）
 
 ```csv
 level,category,japanese,english,alternatives,explanation
 junior,過去形,昨日はとても忙しかったです。,I was very busy yesterday.,I was really busy yesterday.,be動詞の過去形 was / were。
 ```
 
-- `level` は `junior`（中学）か `senior`（高校）です。
+- `level` は TOEIC Bridge なら `junior`（中学）か `senior`（高校）、TOEIC L&R なら `s600`・`s730`・`s860`（スコア帯）です。
 - `alternatives`（別解）は `|` で区切って複数書けます。短縮形の違い（`I'm` と `I am` など）や句読点の違いは自動で同じとみなすので、書かなくてかまいません。
 - カンマを含む値はダブルクォートで囲みます。`#` で始まる行はコメントです。
 - 同じカテゴリの問題は 10 問ごとに 1 ステージになり、11 問目からは「その2」になります。新しい問題はカテゴリの末尾に足すと、既存ステージの中身が変わりません。

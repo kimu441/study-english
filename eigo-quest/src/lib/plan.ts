@@ -1,5 +1,5 @@
 import type { BookId, Card, Deck, ReviewLog, ScopeKey, Stage, StudyPlan, WordLevel } from '../types';
-import { BOOK_META, DECK_META, LEVELS, LEVEL_LABEL } from '../data/decks';
+import { BOOK_META, DECK_META, LEVELS, LEVEL_LABEL, bookOfLevel } from '../data/decks';
 import { addDays, diffDays } from './srs';
 import { isDue } from './stats';
 import { SESSION_SIZE } from './session';
@@ -17,16 +17,18 @@ export const ALL_SCOPES: ScopeKey[] = [
   'custom',
   ...LEVELS.map((l) => `composition:${l}` as const),
 ];
-/** TOEIC Bridge の単語・英作文はレベル別、それ以外の単語帳は単語帳ごとに1つの範囲 */
+/** TOEIC（Bridge・L&R）の単語・英作文はレベル別、それ以外の単語帳は単語帳ごとに1つの範囲 */
 export const scopeKey = (deck: Deck, book: BookId, level: WordLevel): ScopeKey =>
-  book === 'toeic' ? `${deck}:${level}` : book;
+  book === 'toeic' || book === 'toeiclr' ? `${deck}:${level}` : book;
 export const scopeOf = (c: Card): ScopeKey => scopeKey(c.deck, c.book, c.level);
 
-/** 範囲の表示名（「TOEIC・中学」「高校必修800」など） */
+/** 範囲の表示名（「Bridge・中学」「TOEIC・730点」「L&R英作文・600点」「高校必修800」など） */
 export function scopeLabel(key: ScopeKey) {
   if (key === 'core800' || key === 'custom') return BOOK_META[key].label;
   const [deck, level] = key.split(':') as [Deck, WordLevel];
-  return `${deck === 'word' ? BOOK_META.toeic.short : DECK_META[deck].short}・${LEVEL_LABEL[level]}`;
+  const book = bookOfLevel(level);
+  const name = deck === 'word' ? BOOK_META[book].short : `${book === 'toeiclr' ? 'L&R' : ''}${DECK_META[deck].short}`;
+  return `${name}・${LEVEL_LABEL[level]}`;
 }
 
 /** 新出 n 問を終えるのに必要なクエスト（レッスン）の回数 */

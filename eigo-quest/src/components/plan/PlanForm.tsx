@@ -36,7 +36,7 @@ export default function PlanForm({ initial, today, counts, onSave, onCancel, onD
       <h2 className="text-xl font-black text-slate-700">{initial ? '学習計画を変更' : '試験日を設定しよう'}</h2>
 
       <label className="block">
-        <span className="text-xs font-extrabold text-slate-400">TOEIC Bridge の試験日</span>
+        <span className="text-xs font-extrabold text-slate-400">試験日</span>
         <input
           type="date"
           value={examDate}

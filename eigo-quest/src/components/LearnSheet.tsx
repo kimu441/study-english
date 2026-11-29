@@ -6,10 +6,12 @@ import Segmented from './ui/Segmented';
 import VoicePicker from './VoicePicker';
 import { CardHole } from './Logo';
 import { BTN_PRIMARY, choiceClass } from './ui/styles';
-import { BOOK_META, LEVEL_LABEL, WORD_BOOKS } from '../data/decks';
+import { BOOK_META, COMPOSE_NOTE, LEVEL_LABEL } from '../data/decks';
 
 interface Props {
   deck: Deck;
+  /** 選べる単語帳・教材 */
+  books: BookId[];
   book: BookId;
   onBook: (b: BookId) => void;
   levels: WordLevel[];
@@ -54,11 +56,11 @@ export default function LearnSheet(p: Props) {
         </div>
 
         <div className="space-y-4">
-          {p.deck === 'word' ? (
+          {p.books.length > 1 && (
             <section>
-              <p className="mb-2 text-xs font-black text-slate-500">単語帳</p>
+              <p className="mb-2 text-xs font-black text-slate-500">{p.deck === 'word' ? '単語帳' : '教材'}</p>
               <div className="grid gap-2">
-                {WORD_BOOKS.map((b) => (
+                {p.books.map((b) => (
                   <button
                     key={b}
                     aria-pressed={p.book === b}
@@ -67,13 +69,11 @@ export default function LearnSheet(p: Props) {
                   >
                     <CardHole className={p.book === b ? 'border-brand-600 bg-brand-50' : 'border-slate-200'} />
                     <b className="block text-[15px] text-ink">{BOOK_META[b].label}</b>
-                    <span className="block text-xs text-slate-500">{BOOK_META[b].note}</span>
+                    <span className="block text-xs text-slate-500">{(p.deck === 'composition' && COMPOSE_NOTE[b]) || BOOK_META[b].note}</span>
                   </button>
                 ))}
               </div>
             </section>
-          ) : (
-            <p className="text-sm text-slate-500">瞬間英作文は TOEIC Bridge の場面で使う文です。</p>
           )}
 
           {p.levels.length > 1 && (
